@@ -34,8 +34,9 @@ const LocationPage: React.FC = () => {
   const preposition = location.type === "region" ? "para" : isCity ? "em" : "no";
   const displayLocation = `${preposition} ${locName}`;
 
-  const pageTitle = `Auto Center e Manutenção Automotiva ${displayLocation} | BS CAR CENTER`;
-  const pageDesc = `Auto Center com fácil acesso para ${locName}. Manutenção automotiva, freios, suspensão, geometria, injeção, troca de óleo e escapamentos no Novo Mundo.`;
+  const isPinhais = slug === 'pinhais';
+  const pageTitle = isPinhais ? 'Escapamentos para motoristas de Pinhais | BS CAR CENTER' : `Auto Center e Manutenção Automotiva ${displayLocation} | BS CAR CENTER`;
+  const pageDesc = isPinhais ? 'Procura escapamento em Pinhais? Consulte avaliação na BS CAR CENTER, no Novo Mundo, Curitiba. Envie modelo, ano e sintomas para orientar seu orçamento.' : `Auto Center com fácil acesso para ${locName}. Manutenção automotiva, freios, suspensão, geometria, injeção, troca de óleo e escapamentos no Novo Mundo.`;
   const canonicalPath = `/local/${slug}`;
 
   return (
@@ -86,7 +87,7 @@ const LocationPage: React.FC = () => {
               </div>
 
               <h1 className="text-3xl md:text-5xl font-heading font-black mb-4 leading-tight">
-                Auto Center e Manutenção Automotiva para {locName}
+                {isPinhais ? 'Escapamentos para motoristas de Pinhais' : `Auto Center e Manutenção Automotiva para ${locName}`}
               </h1>
 
               {/* Answer-first block */}
@@ -180,6 +181,21 @@ const LocationPage: React.FC = () => {
               ))}
             </div>
           </div>
+
+          {isPinhais && (
+            <section className="bg-white p-6 md:p-8 rounded-3xl border border-gray-200 mb-10 space-y-5" aria-labelledby="escapamentos-pinhais">
+              <h2 id="escapamentos-pinhais" className="text-2xl font-heading font-bold text-primary-dark">Procurando uma oficina de escapamentos em Pinhais?</h2>
+              <p className="text-gray-700 leading-relaxed">A BS CAR CENTER recebe motoristas de Pinhais na oficina da Rua Pedro Gusso, 2340, Novo Mundo, em Curitiba. Esta página apresenta uma opção de atendimento fora de Pinhais, não uma filial na cidade. Consulte a agenda antes de se deslocar.</p>
+              <h3 className="text-lg font-bold">O que informar para pedir uma avaliação</h3>
+              <ul className="list-disc pl-5 space-y-2 text-gray-700">
+                <li>Marca, modelo, ano e motorização do veículo.</li>
+                <li>O que mudou: barulho, vibração, peça solta ou outro sintoma, e quando começou.</li>
+                <li>Reparos anteriores e fotos ou vídeos feitos com o veículo parado, sem se expor a partes quentes ou entrar sob o carro.</li>
+              </ul>
+              <p className="text-gray-700 leading-relaxed">Essas informações ajudam na conversa inicial, mas não substituem a inspeção. Antes de autorizar o serviço, confirme quais componentes precisam de reparo ou troca, a compatibilidade das peças, o valor total e o prazo. Não é necessário presumir a troca de todo o sistema apenas pelo barulho.</p>
+              <Link className="text-primary-blue font-bold underline" to="/escapamentos-curitiba">Conheça o atendimento de escapamentos</Link>
+            </section>
+          )}
 
           {/* Map and Directions */}
           <div className="bg-white p-6 rounded-3xl border border-gray-200 shadow-sm mb-10">
