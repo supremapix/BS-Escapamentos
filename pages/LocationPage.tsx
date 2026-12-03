@@ -197,6 +197,21 @@ const LocationPage: React.FC = () => {
             </section>
           )}
 
+          {slug === 'neo-ville' && (
+            <section className="bg-white p-6 md:p-8 rounded-3xl border border-gray-200 mb-10 space-y-4" aria-labelledby="avaliacao-neo-ville">
+              <h2 id="avaliacao-neo-ville" className="text-2xl font-heading font-bold text-primary-dark">Oficina para quem sai da região do Neo Ville: como pedir uma avaliação</h2>
+              <p className="text-gray-700 leading-relaxed">A BS CAR CENTER recebe o veículo na Rua Pedro Gusso, 2340, no Novo Mundo, em Curitiba. Use esse endereço para traçar a rota e confirme o atendimento antes de sair. O Neo Ville é a região de origem do motorista, não uma unidade da oficina.</p>
+              <h3 className="text-lg font-bold">O barulho aparece ao frear ou só em piso irregular?</h3>
+              <p className="text-gray-700 leading-relaxed">Conte à equipe quando você já percebeu o sintoma: ao frear, ao passar por uma irregularidade ou ao virar. Informe também o modelo, o ano e se houve intervenção recente. Não tente repetir o problema de propósito. O contexto orienta a conversa, mas só a inspeção pode determinar quais peças precisam de serviço.</p>
+              <h3 className="text-lg font-bold">O que confirmar antes de deixar o veículo?</h3>
+              <p className="text-gray-700 leading-relaxed">Pergunte como funciona a avaliação, onde entregar as chaves e se peças e mão de obra serão discriminadas na proposta. Use a recepção do nº 2340 como referência; a equipe orienta o acesso aos boxes quando necessário.</p>
+              <div className="flex flex-wrap gap-4">
+                <Link className="text-primary-blue font-bold underline" to="/manutencao-automotiva-curitiba">Veja os serviços de manutenção automotiva</Link>
+                <Link className="text-primary-blue font-bold underline" to="/local/novo-mundo">Confira a página do Novo Mundo</Link>
+              </div>
+            </section>
+          )}
+
           {/* Map and Directions */}
           <div className="bg-white p-6 rounded-3xl border border-gray-200 shadow-sm mb-10">
             <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-4">
