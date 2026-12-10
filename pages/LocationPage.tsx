@@ -35,8 +35,9 @@ const LocationPage: React.FC = () => {
   const displayLocation = `${preposition} ${locName}`;
 
   const isPinhais = slug === 'pinhais';
-  const pageTitle = isPinhais ? 'Escapamentos para motoristas de Pinhais | BS CAR CENTER' : `Auto Center e Manutenção Automotiva ${displayLocation} | BS CAR CENTER`;
-  const pageDesc = isPinhais ? 'Procura escapamento em Pinhais? Consulte avaliação na BS CAR CENTER, no Novo Mundo, Curitiba. Envie modelo, ano e sintomas para orientar seu orçamento.' : `Auto Center com fácil acesso para ${locName}. Manutenção automotiva, freios, suspensão, geometria, injeção, troca de óleo e escapamentos no Novo Mundo.`;
+  const isCapaoRaso = slug === 'capao-raso';
+  const pageTitle = isPinhais ? 'Escapamentos para motoristas de Pinhais | BS CAR CENTER' : isCapaoRaso ? 'Oficina para motoristas do Capão Raso | BS CAR CENTER' : `Auto Center e Manutenção Automotiva ${displayLocation} | BS CAR CENTER`;
+  const pageDesc = isPinhais ? 'Procura escapamento em Pinhais? Consulte avaliação na BS CAR CENTER, no Novo Mundo, Curitiba. Envie modelo, ano e sintomas para orientar seu orçamento.' : isCapaoRaso ? 'Sai do Capão Raso? Veja o que informar ao pedir uma avaliação de vibração no volante na BS CAR CENTER, na Rua Pedro Gusso, no Novo Mundo.' : `Auto Center com fácil acesso para ${locName}. Manutenção automotiva, freios, suspensão, geometria, injeção, troca de óleo e escapamentos no Novo Mundo.`;
   const canonicalPath = `/local/${slug}`;
 
   return (
@@ -208,6 +209,21 @@ const LocationPage: React.FC = () => {
               <div className="flex flex-wrap gap-4">
                 <Link className="text-primary-blue font-bold underline" to="/manutencao-automotiva-curitiba">Veja os serviços de manutenção automotiva</Link>
                 <Link className="text-primary-blue font-bold underline" to="/local/novo-mundo">Confira a página do Novo Mundo</Link>
+              </div>
+            </section>
+          )}
+
+          {isCapaoRaso && (
+            <section className="bg-white p-6 md:p-8 rounded-3xl border border-gray-200 mb-10 space-y-4" aria-labelledby="avaliacao-capao-raso">
+              <h2 id="avaliacao-capao-raso" className="text-2xl font-heading font-bold text-primary-dark">Vibração no volante? O que contar à oficina antes de sair do Capão Raso</h2>
+              <p className="text-gray-700 leading-relaxed">A BS CAR CENTER recebe motoristas do Capão Raso na Rua Pedro Gusso, 2340, no Novo Mundo. O endereço do mapa abaixo é o da recepção, não de uma filial no Capão Raso. Confirme o atendimento antes de sair.</p>
+              <h3 className="text-lg font-bold">Treme ao frear ou também quando você mantém a velocidade?</h3>
+              <p className="text-gray-700 leading-relaxed">Descreva o que já percebeu, sem tentar reproduzir o sintoma. Diga se a vibração aparece no volante ou no carro todo e se começou depois de um buraco ou de uma troca de pneus. Informe também o modelo e o ano do veículo.</p>
+              <h3 className="text-lg font-bold">Por que não pedir só um balanceamento?</h3>
+              <p className="text-gray-700 leading-relaxed">A vibração pode ter mais de uma origem. O relato ajuda a equipe a decidir se começa a avaliação por pneus e rodas, freios ou suspensão. Antes de autorizar, pergunte o que foi encontrado e o que entra no orçamento.</p>
+              <div className="flex flex-wrap gap-4">
+                <Link className="text-primary-blue font-bold underline" to="/servicos/geometria-balanceamento">Entenda geometria e balanceamento</Link>
+                <Link className="text-primary-blue font-bold underline" to="/blog/sinais-de-desgaste-nos-freios">Veja sinais de desgaste nos freios</Link>
               </div>
             </section>
           )}
