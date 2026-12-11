@@ -987,5 +987,222 @@ export const BLOG_POSTS: BlogPost[] = [
         </div>
       </div>
     `
+  },
+
+  // ARTIGO 15 — Escapamento esportivo (hub: outras pessoas pesquisaram)
+  {
+    id: 15,
+    slug: "escapamento-esportivo-em-curitiba-o-que-avaliar-antes-de-instalar",
+    title: "Escapamento Esportivo em Curitiba: O Que Avaliar Antes de Instalar no Seu Carro",
+    metaTitle: "Escapamento Esportivo em Curitiba: O Que Avaliar | BS CAR CENTER",
+    metaDescription: "Quer escapamento esportivo em Curitiba? Entenda ruído, legalidade, catalisador, material e instalação correta antes de decidir, com orientação da BS no Novo Mundo.",
+    excerpt: "Som mais encorpado sem dor de cabeça: o que verificar em ruído, legalidade, catalisador, material e instalação antes de colocar um escapamento esportivo em Curitiba.",
+    date: "11 Dez 2026",
+    datePublished: "2026-12-11",
+    dateModified: "2026-12-11",
+    category: "Escapamentos",
+    readingTime: "7 min",
+    keywords: ["escapamento esportivo Curitiba", "escapamento esportivo legalizado", "ponteira esportiva Curitiba", "oficina de escapamentos Novo Mundo", "silencioso esportivo Curitiba"],
+    image: "/blog/escapamento-esportivo-em-curitiba.svg",
+    faq: [
+      { question: "Escapamento esportivo é proibido?", answer: "Não é o nome 'esportivo' que define a irregularidade, e sim o resultado: descarga livre, silenciador defeituoso ou inoperante e ruído acima dos limites previstos são infração grave pelo artigo 230, inciso XI, do Código de Trânsito Brasileiro. Peças certificadas, com silenciador funcionando e emissões dentro dos limites, são o caminho seguro; na dúvida, confirme as regras vigentes antes de instalar." },
+      { question: "Preciso tirar o catalisador para o carro 'respirar' melhor?", answer: "Não. O catalisador é item obrigatório de controle de emissões e a sua remoção pode gerar infração, acender a luz de injeção, alterar a leitura da sonda lambda e desvalorizar o veículo. Um projeto esportivo bem feito mantém o catalisador homologado e trabalha no silencioso e na tubulação a partir dele." },
+      { question: "Escapamento esportivo aumenta a potência do carro?", answer: "Em carros de rua originais, o ganho costuma ser pequeno ou imperceptível; o efeito mais claro é o timbre do som e, em alguns casos, uma resposta um pouco mais livre em rotações altas. Desconfie de promessas grandes de potência só com a troca do silencioso traseiro." },
+      { question: "A BS CAR CENTER instala escapamento esportivo?", answer: "Sim. A BS CAR CENTER, no Novo Mundo, em Curitiba, trabalha com sistemas de exaustão, incluindo catalisadores homologados, silenciosos intermediários e traseiros, tubulações e escapamentos esportivos. A avaliação é feita com o carro no elevador, antes de qualquer orçamento fechado." }
+    ],
+    content: `
+      <div class="lead-box bg-blue-50 border-l-4 border-primary-blue p-5 rounded-r-2xl mb-6">
+        <p class="font-semibold text-gray-800 text-base leading-relaxed">
+          <strong>Resposta Direta ao Motorista:</strong> antes de instalar um escapamento esportivo em Curitiba, avalie cinco pontos: (1) o nível de ruído e a legalidade — descarga livre ou silenciador inoperante é infração grave; (2) a manutenção do catalisador homologado, que não deve ser removido; (3) o material da peça, preferindo aço galvanizado, aluminizado ou inox para o clima úmido da cidade; (4) o dimensionamento correto para o motor do seu carro, para não gerar ressonância incômoda na cabine; e (5) a instalação com solda e fixações adequadas, feita com o carro no elevador e conferência de vazamentos ao final.
+        </p>
+      </div>
+
+      <h2>O que muda, de fato, com um escapamento esportivo?</h2>
+      <p>O sistema de exaustão de um carro de passeio é formado, em linhas gerais, pelo coletor, pelo catalisador, pelo silencioso intermediário (ou abafador), pela tubulação e pelo silencioso traseiro com a ponteira. Quando se fala em "escapamento esportivo", na maioria dos casos a alteração é no silencioso traseiro e na ponteira, às vezes incluindo a tubulação a partir do catalisador — o chamado <em>cat-back</em>.</p>
+      <p>O efeito mais perceptível é o <strong>timbre</strong>: um som mais grave e encorpado, principalmente em acelerações. Em desempenho, para um carro original de rua, o ganho tende a ser discreto. Quem promete grandes saltos de potência apenas com a troca do silencioso está vendendo ilusão: o motor continua aspirando e queimando a mesma mistura, comandado pela mesma central de injeção.</p>
+
+      <h2>Legalidade: onde mora o problema</h2>
+      <p>O Código de Trânsito Brasileiro, no artigo 230, inciso XI, considera infração grave conduzir o veículo "com descarga livre ou silenciador de motor de explosão defeituoso, deficiente ou inoperante", com multa e retenção do veículo para regularização. Além disso, resoluções do Conama definem limites máximos de ruído para os veículos, e peças de reposição do sistema de exaustão devem atender às normas técnicas e de certificação aplicáveis.</p>
+      <p>Na prática, isso significa que o problema não é a palavra "esportivo" na caixa da peça, e sim o resultado final: se o carro fica com descarga praticamente livre, sem silenciador eficiente, ou com ruído muito acima do padrão, o risco de autuação em uma fiscalização é real. Um silencioso esportivo de procedência, dimensionado para o modelo e instalado mantendo o restante do sistema íntegro, é uma situação bem diferente de um cano reto soldado no lugar do abafador.</p>
+      <p>Como normas e critérios de fiscalização podem ser atualizados, a recomendação é confirmar as regras vigentes antes de uma alteração maior e guardar a nota e a documentação da peça instalada.</p>
+
+      <h2>Catalisador: não remova</h2>
+      <p>De tempos em tempos aparece a ideia de "tirar o catalisador para o carro andar mais". É uma má ideia por vários motivos: o catalisador é o principal item de controle de emissões do veículo; a sua ausência pode configurar infração e problema ambiental; a sonda lambda passa a ler gases fora do esperado, o que pode acender a luz de injeção e fazer a central trabalhar com estratégia de emergência; e o carro perde valor de revenda, porque qualquer comprador ou vistoriador atento percebe a adulteração.</p>
+      <p>Se o catalisador do seu carro está com defeito — chocalho interno, perda de desempenho, luz de injeção acesa —, o caminho correto é o diagnóstico e, quando necessário, a substituição por peça homologada. Temos um guia específico sobre <a href="/blog/catalisador-com-defeito-sinais-e-cuidados">sinais de catalisador com defeito</a> aqui no blog.</p>
+
+      <h2>Material: o clima de Curitiba cobra a conta</h2>
+      <p>Curitiba tem umidade alta e noites frias boa parte do ano. Dentro da tubulação, os gases quentes encontram o metal frio e formam condensação; em trajetos curtos, essa água não evapora por completo e ataca a chapa por dentro. É por isso que silenciosos de chapa fina e sem proteção apodrecem rápido por aqui, muitas vezes de dentro para fora.</p>
+      <ul>
+        <li><strong>Aço galvanizado ou aluminizado:</strong> boa relação entre custo e durabilidade para uso diário, com revestimento que retarda a corrosão.</li>
+        <li><strong>Aço inox:</strong> maior resistência à corrosão e visual diferenciado, comum em projetos esportivos; exige solda adequada ao material.</li>
+        <li><strong>Chapa comum sem proteção:</strong> tende a durar pouco no nosso clima, mesmo que o preço inicial pareça atraente.</li>
+      </ul>
+
+      <h2>Dimensionamento e ressonância na cabine</h2>
+      <p>Um erro frequente é instalar um silencioso "universal" muito aberto em um carro de uso diário. O resultado costuma ser a chamada ressonância: um ronco contínuo e cansativo dentro da cabine em velocidade de cruzeiro, justamente na faixa de rotação mais usada na cidade e na rodovia. O dimensionamento correto considera a cilindrada do motor, o comprimento da tubulação e o volume do silencioso, para entregar som esportivo na aceleração sem transformar cada deslocamento em tortura sonora.</p>
+      <p>Também vale conferir as borrachas e suportes de fixação: um escapamento novo preso com borrachas ressecadas transmite vibração para a carroceria e pode bater no assoalho em lombadas e curvas. Se o seu carro já apresenta batidas embaixo, veja o guia sobre <a href="/blog/barulho-metalico-embaixo-do-carro-escapamento-suspensao-ou-defletor">barulho metálico embaixo do carro</a> antes de trocar qualquer peça.</p>
+
+      <h2>Como é uma instalação bem feita</h2>
+      <ol>
+        <li><strong>Avaliação no elevador:</strong> o carro é erguido e todo o sistema é inspecionado — coletor, catalisador, tubulação, silenciosos, suportes e possíveis vazamentos.</li>
+        <li><strong>Definição do projeto:</strong> com base no modelo, no motor e no uso do carro, define-se o que será substituído e o que será mantido.</li>
+        <li><strong>Instalação e alinhamento:</strong> a peça nova é posicionada com folgas corretas em relação ao assoalho, ao tanque e a chicotes, sem encostar em nada.</li>
+        <li><strong>Solda e vedação:</strong> uniões soldadas ou flangeadas com junta adequada, sem vazamento de gases.</li>
+        <li><strong>Conferência final:</strong> motor ligado, verificação de vazamentos, batidas e do nível de ruído em marcha lenta e em aceleração.</li>
+      </ol>
+      <p>Na <strong>BS CAR CENTER</strong> — a antiga BS Escapamentos —, no Novo Mundo, em Curitiba, escapamentos são a especialidade histórica da casa: catalisadores homologados, silenciosos intermediários e traseiros, tubulações e escapamentos esportivos, dentro de um auto center completo. Conheça a página de <a href="/escapamentos-curitiba">escapamentos em Curitiba</a> e o serviço de <a href="/servicos/escapamentos">escapamentos, catalisadores e silenciosos</a>.</p>
+
+      <h2>Outras pessoas pesquisaram</h2>
+      <ul>
+        <li><a href="/blog/silencioso-do-carro-fazendo-barulho-causas-como-resolver">Silencioso do carro fazendo barulho: causas e como resolver</a></li>
+        <li><a href="/blog/escapamento-furado-e-perigoso-continuar-dirigindo">Escapamento furado: é perigoso continuar dirigindo?</a></li>
+        <li><a href="/blog/como-escolher-uma-oficina-de-escapamentos-em-curitiba">Como escolher uma oficina de escapamentos em Curitiba</a></li>
+        <li><a href="/local/novo-mundo">Oficina no Novo Mundo, em Curitiba</a></li>
+      </ul>
+
+      <h2>Perguntas Frequentes sobre Escapamento Esportivo</h2>
+      <div class="faq-section space-y-4 my-6">
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">Escapamento esportivo é proibido?</h3>
+          <p class="text-gray-700 text-sm">Não é o nome "esportivo" que define a irregularidade, e sim o resultado: descarga livre, silenciador defeituoso ou inoperante e ruído acima dos limites previstos são infração grave pelo artigo 230, inciso XI, do Código de Trânsito Brasileiro. Peças certificadas, com silenciador funcionando e emissões dentro dos limites, são o caminho seguro; na dúvida, confirme as regras vigentes antes de instalar.</p>
+        </div>
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">Preciso tirar o catalisador para o carro "respirar" melhor?</h3>
+          <p class="text-gray-700 text-sm">Não. O catalisador é item obrigatório de controle de emissões e a sua remoção pode gerar infração, acender a luz de injeção, alterar a leitura da sonda lambda e desvalorizar o veículo. Um projeto esportivo bem feito mantém o catalisador homologado e trabalha no silencioso e na tubulação a partir dele.</p>
+        </div>
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">Escapamento esportivo aumenta a potência do carro?</h3>
+          <p class="text-gray-700 text-sm">Em carros de rua originais, o ganho costuma ser pequeno ou imperceptível; o efeito mais claro é o timbre do som e, em alguns casos, uma resposta um pouco mais livre em rotações altas. Desconfie de promessas grandes de potência só com a troca do silencioso traseiro.</p>
+        </div>
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">A BS CAR CENTER instala escapamento esportivo?</h3>
+          <p class="text-gray-700 text-sm">Sim. A BS CAR CENTER, no Novo Mundo, em Curitiba, trabalha com sistemas de exaustão, incluindo catalisadores homologados, silenciosos intermediários e traseiros, tubulações e escapamentos esportivos. A avaliação é feita com o carro no elevador, antes de qualquer orçamento fechado.</p>
+        </div>
+      </div>
+
+      <div class="cta-box bg-slate-900 text-white p-6 md:p-8 rounded-2xl my-8 border-t-4 border-primary-yellow">
+        <h3 class="text-xl font-bold text-white mb-2">Quer um som esportivo sem dor de cabeça?</h3>
+        <p class="text-gray-300 text-sm mb-4">
+          Fale com a <strong>BS CAR CENTER</strong> e agende uma avaliação no elevador na R. Pedro Gusso, 2340 - Novo Mundo, Curitiba - PR. Informe o modelo, o ano e o motor do carro e conte o que você espera do som.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a href="https://api.whatsapp.com/send?phone=5541998434800&text=Olá! Gostaria de avaliar um escapamento esportivo para o meu carro na BS CAR CENTER." target="_blank" rel="noopener noreferrer" class="bg-primary-green hover:bg-green-600 text-white font-bold py-2.5 px-5 rounded-xl text-xs inline-flex items-center gap-2 shadow">
+            Falar com a Equipe no WhatsApp: (41) 99843-4800
+          </a>
+          <a href="/contato" class="bg-white/10 hover:bg-white/20 text-white font-bold py-2.5 px-5 rounded-xl text-xs inline-flex items-center gap-2 border border-white/20">
+            Contato e Localização
+          </a>
+        </div>
+      </div>
+    `
+  },
+
+  // ARTIGO 16 — Freio fazendo barulho (hub: outras pessoas pesquisaram)
+  {
+    id: 16,
+    slug: "freio-fazendo-barulho-em-curitiba-o-que-pode-ser",
+    title: "Freio Fazendo Barulho em Curitiba: O Que Pode Ser e Quando é Perigoso",
+    metaTitle: "Freio Fazendo Barulho em Curitiba: O Que Pode Ser | BS CAR CENTER",
+    metaDescription: "Chiado, raspado metálico ou pedal baixo ao frear? Entenda as causas do barulho no freio, o que é urgência e quando procurar oficina no Novo Mundo, Curitiba.",
+    excerpt: "Chiado nas primeiras frenagens, raspado de ferro ou pedal descendo demais: aprenda a diferenciar os barulhos do freio e saiba quando parar e procurar avaliação em Curitiba.",
+    date: "11 Dez 2026",
+    datePublished: "2026-12-11",
+    dateModified: "2026-12-11",
+    category: "Freios",
+    readingTime: "7 min",
+    keywords: ["freio fazendo barulho Curitiba", "pastilha de freio barulho", "chiado ao frear", "troca de pastilha de freio Curitiba", "oficina de freios Novo Mundo"],
+    image: "/blog/freio-fazendo-barulho-em-curitiba.svg",
+    faq: [
+      { question: "Freio chiando significa pastilha gasta?", answer: "Nem sempre. O chiado pode vir da composição da pastilha, de vitrificação da superfície, de elementos antirruído danificados, de contaminação ou de montagem inadequada, mesmo com material de atrito restante. Mas pastilha no fim da vida útil está entre as causas que precisam ser verificadas com a roda removida e a espessura medida." },
+      { question: "Barulho de ferro raspando ao frear é perigoso?", answer: "É um sinal de maior preocupação: costuma indicar que o material de atrito acabou e a base metálica da pastilha está tocando o disco, o que danifica o disco rapidamente e compromete a frenagem. Nesse caso, evite rodar e procure avaliação o quanto antes." },
+      { question: "Pastilha nova pode fazer barulho?", answer: "Pode, principalmente durante o assentamento inicial contra o disco, ou quando há incompatibilidade de material, disco com sulcos ou montagem incorreta. Se o ruído persiste, aumenta ou vem acompanhado de vibração e pedal diferente, o conjunto deve ser reavaliado." },
+      { question: "Onde avaliar o freio em Curitiba?", answer: "A BS CAR CENTER, na R. Pedro Gusso, 2340 - Novo Mundo, Curitiba - PR, faz avaliação detalhada e substituição de pastilhas, discos, tambores, sapatas, cilindros e fluido de freio com aferição técnica. Telefone (41) 3268-3473 e WhatsApp (41) 99843-4800." }
+    ],
+    content: `
+      <div class="lead-box bg-blue-50 border-l-4 border-primary-blue p-5 rounded-r-2xl mb-6">
+        <p class="font-semibold text-gray-800 text-base leading-relaxed">
+          <strong>Resposta Direta ao Motorista:</strong> o tipo de barulho ajuda a separar o que pode esperar do que pede oficina hoje. Chiado leve só nas primeiras frenagens de uma manhã úmida em Curitiba costuma ser oxidação superficial do disco e tende a sumir. Chiado constante pede inspeção de pastilhas, discos e pinças. Raspado metálico, pedal baixo ou mole, vibração forte ao frear e carro puxando para um lado são sinais de urgência: reduza o uso e procure avaliação sem adiar.
+        </p>
+      </div>
+
+      <h2>Por que o freio faz barulho?</h2>
+      <p>O freio para o carro por atrito: a pastilha é prensada contra o disco (ou a sapata contra o tambor, nas rodas traseiras de muitos modelos). Atrito gera vibração, e parte dessa vibração cai na faixa que o ouvido percebe como ruído. Por isso, nem todo som é defeito — mas alguns sons são avisos projetados justamente para serem ouvidos, como o indicador metálico de desgaste da pastilha.</p>
+      <p>O som sozinho não fecha diagnóstico. Ele indica onde olhar: espessura das pastilhas dos dois lados, estado das pistas dos discos, liberdade de movimento das pinças e dos pinos-guia, chapas antirruído, contaminação por óleo ou graxa e nível e condição do fluido de freio.</p>
+
+      <h2>Os barulhos mais comuns e o que costumam indicar</h2>
+      <h3>Chiado agudo ao frear</h3>
+      <p>É o ruído mais comum. Pode aparecer em freadas leves ou mais fortes e tem várias causas possíveis: pastilha próxima do limite, com o avisador metálico encostando no disco; composição mais dura do material de atrito; superfície vitrificada pelo calor; disco com acabamento irregular ou sulcos; elementos antirruído ausentes ou danificados; ou montagem inadequada. A espessura real da pastilha só se confirma medindo, com a roda fora.</p>
+      <h3>Raspado metálico contínuo</h3>
+      <p>Quando o som vira um raspado de ferro — primeiro só ao frear, depois quase o tempo todo —, a suspeita principal é pastilha sem material de atrito, com a base metálica trabalhando direto no disco. Além do risco à frenagem, cada quilômetro assim aprofunda sulcos no disco e transforma uma troca de pastilhas em troca de pastilhas e discos.</p>
+      <h3>Ronco ou trepidação ao parar</h3>
+      <p>Um ronco grave quando o carro está quase parando, ou trepidação no pedal e no volante durante a frenagem, pode estar ligado a disco com espessura irregular ou empenado, contaminação da superfície ou problemas em rolamento e suspensão. Como suspensão e freio trabalham juntos, a avaliação deve olhar o conjunto — veja também nosso guia de <a href="/blog/como-saber-se-a-suspensao-precisa-de-avaliacao">sinais de desgaste na suspensão</a>.</p>
+      <h3>Barulho nas primeiras frenagens do dia</h3>
+      <p>Em Curitiba, manhãs úmidas e garoa são frequentes. Uma fina camada de oxidação se forma na pista do disco durante a noite e as primeiras frenagens "limpam" essa superfície, com um chiado ou raspado leve que desaparece em poucos quarteirões. Se o ruído some e o pedal está normal, geralmente não há defeito. Se ele persiste o dia todo, aí sim merece inspeção.</p>
+
+      <h2>Sinais que pedem oficina sem adiar</h2>
+      <ul>
+        <li><strong>Pedal baixo, mole ou descendo mais que o normal:</strong> pode indicar fluido faltando por vazamento, pastilhas muito gastas ou ar no circuito hidráulico.</li>
+        <li><strong>Raspado metálico intenso e contínuo:</strong> provável contato de metal com metal no conjunto pastilha-disco.</li>
+        <li><strong>Carro puxando para um lado ao frear:</strong> diferença de atuação entre as rodas, como pinça travando ou contaminação de um lado.</li>
+        <li><strong>Uma roda esquentando muito mais que as outras:</strong> sinal clássico de pinça que não retorna e mantém a pastilha encostada.</li>
+        <li><strong>Luz de freio ou de ABS acesa no painel:</strong> o sistema está avisando uma falha que precisa ser lida e corrigida.</li>
+        <li><strong>Vazamento de fluido perto das rodas ou no cofre do motor:</strong> fluido de freio não "some" sem motivo.</li>
+      </ul>
+      <p>Com qualquer um desses sinais, o mais seguro é não confiar em "só mais uns dias". Freio é o sistema que mais protege você e os outros no trânsito da cidade.</p>
+
+      <h2>Quando trocar as pastilhas de freio?</h2>
+      <p>Não existe uma quilometragem única válida para todo mundo. A durabilidade varia com o peso do veículo, o trânsito enfrentado, o percurso (urbano ou rodoviário), o estilo de condução, o material da pastilha, o estado dos discos e o funcionamento das pinças. No uso urbano de Curitiba, com ciclos frequentes de aceleração e frenagem, o desgaste tende a ser mais rápido que em uso predominante de rodovia.</p>
+      <p>O critério correto é a <strong>espessura e a condição</strong> do material de atrito, comparadas ao limite da aplicação, sempre avaliando os dois lados do mesmo eixo. Na mesma inspeção, vale conferir discos, tambores e sapatas (quando houver), cilindros e o fluido de freio, que absorve umidade com o tempo e perde eficiência. Nosso artigo sobre <a href="/blog/sinais-de-desgaste-nos-freios">sinais de desgaste nos freios</a> detalha o que observar em cada item.</p>
+
+      <h2>Pastilha nova chiando: é normal?</h2>
+      <p>Nos primeiros dias após a troca, pastilhas e discos novos passam por um assentamento: as superfícies se acomodam uma à outra e um ruído leve pode aparecer. O que não é normal é chiado forte e persistente, raspado, vibração ou pedal diferente depois da troca. Nesses casos, as causas prováveis são incompatibilidade entre materiais, disco reaproveitado com sulcos profundos, chapas antirruído esquecidas ou danificadas, pinos-guia sem lubrificação adequada ou montagem incorreta — tudo verificável em uma reinspeção.</p>
+
+      <h2>Como é a avaliação na BS CAR CENTER</h2>
+      <p>Na <strong>BS CAR CENTER</strong>, no Novo Mundo, em Curitiba, o serviço de freios inclui avaliação detalhada e substituição de pastilhas, discos, tambores, sapatas, cilindros e fluido de freio com aferição técnica, dentro de um auto center completo que também cuida de suspensão, geometria, balanceamento, scanner, injeção, troca de óleo, câmbio automático, motores e escapamentos. Conheça a página do serviço de <a href="/servicos/freios">freios</a> e a de <a href="/manutencao-automotiva-curitiba">manutenção automotiva em Curitiba</a>.</p>
+      <p>Ao chegar, conte quando o barulho aparece: só frio, só quente, em frenagem leve ou forte, com o carro carregado, depois de chuva. Esses detalhes encurtam o diagnóstico e evitam troca de peça boa.</p>
+
+      <h2>Outras pessoas pesquisaram</h2>
+      <ul>
+        <li><a href="/blog/quando-fazer-geometria-e-balanceamento">Quando fazer geometria e balanceamento?</a></li>
+        <li><a href="/blog/o-que-o-scanner-automotivo-consegue-identificar">O que o scanner automotivo consegue identificar?</a></li>
+        <li><a href="/servicos/suspensao">Suspensão automotiva em Curitiba</a></li>
+        <li><a href="/local/capao-raso">Oficina para quem mora no Capão Raso</a></li>
+      </ul>
+
+      <h2>Perguntas Frequentes sobre Barulho no Freio</h2>
+      <div class="faq-section space-y-4 my-6">
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">Freio chiando significa pastilha gasta?</h3>
+          <p class="text-gray-700 text-sm">Nem sempre. O chiado pode vir da composição da pastilha, de vitrificação da superfície, de elementos antirruído danificados, de contaminação ou de montagem inadequada, mesmo com material de atrito restante. Mas pastilha no fim da vida útil está entre as causas que precisam ser verificadas com a roda removida e a espessura medida.</p>
+        </div>
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">Barulho de ferro raspando ao frear é perigoso?</h3>
+          <p class="text-gray-700 text-sm">É um sinal de maior preocupação: costuma indicar que o material de atrito acabou e a base metálica da pastilha está tocando o disco, o que danifica o disco rapidamente e compromete a frenagem. Nesse caso, evite rodar e procure avaliação o quanto antes.</p>
+        </div>
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">Pastilha nova pode fazer barulho?</h3>
+          <p class="text-gray-700 text-sm">Pode, principalmente durante o assentamento inicial contra o disco, ou quando há incompatibilidade de material, disco com sulcos ou montagem incorreta. Se o ruído persiste, aumenta ou vem acompanhado de vibração e pedal diferente, o conjunto deve ser reavaliado.</p>
+        </div>
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">Onde avaliar o freio em Curitiba?</h3>
+          <p class="text-gray-700 text-sm">A BS CAR CENTER, na R. Pedro Gusso, 2340 - Novo Mundo, Curitiba - PR, faz avaliação detalhada e substituição de pastilhas, discos, tambores, sapatas, cilindros e fluido de freio com aferição técnica. Telefone (41) 3268-3473 e WhatsApp (41) 99843-4800.</p>
+        </div>
+      </div>
+
+      <div class="cta-box bg-slate-900 text-white p-6 md:p-8 rounded-2xl my-8 border-t-4 border-primary-yellow">
+        <h3 class="text-xl font-bold text-white mb-2">Seu freio está fazendo barulho?</h3>
+        <p class="text-gray-300 text-sm mb-4">
+          Fale com a <strong>BS CAR CENTER</strong> e agende uma avaliação na R. Pedro Gusso, 2340 - Novo Mundo, Curitiba - PR. Descreva o barulho e quando ele aparece para a equipe orientar você.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a href="https://api.whatsapp.com/send?phone=5541998434800&text=Olá! Meu carro está fazendo barulho ao frear e gostaria de agendar uma avaliação na BS CAR CENTER." target="_blank" rel="noopener noreferrer" class="bg-primary-green hover:bg-green-600 text-white font-bold py-2.5 px-5 rounded-xl text-xs inline-flex items-center gap-2 shadow">
+            Falar com a Equipe no WhatsApp: (41) 99843-4800
+          </a>
+          <a href="/contato" class="bg-white/10 hover:bg-white/20 text-white font-bold py-2.5 px-5 rounded-xl text-xs inline-flex items-center gap-2 border border-white/20">
+            Contato e Localização
+          </a>
+        </div>
+      </div>
+    `
   }
 ];

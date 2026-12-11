@@ -35,6 +35,7 @@ const BlogPost: React.FC = () => {
         canonicalPath={`/blog/${post.slug}`}
         image={post.image}
         schemaType="Article"
+        faqData={post.faq}
         keywords={post.keywords ? post.keywords.join(', ') : `escapamentos curitiba, ${post.title.toLowerCase()}, auto center novo mundo`}
         articleData={{
           headline: post.title,

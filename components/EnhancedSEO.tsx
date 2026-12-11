@@ -18,6 +18,7 @@ interface EnhancedSEOProps {
     name: string;
     type: 'City' | 'Neighborhood' | 'AdministrativeArea' | 'Place';
   }[];
+  faqData?: { question: string; answer: string }[];
   articleData?: {
     headline: string;
     datePublished?: string;
@@ -37,6 +38,7 @@ const EnhancedSEO: React.FC<EnhancedSEOProps> = ({
   noindex = false,
   serviceData,
   areaServed,
+  faqData,
   articleData
 }) => {
   const cleanPath = canonicalPath.startsWith('/') ? canonicalPath : `/${canonicalPath}`;
@@ -176,6 +178,18 @@ const EnhancedSEO: React.FC<EnhancedSEOProps> = ({
           "item": fullUrl
         }
       ]
+    });
+  }
+
+  if (faqData && faqData.length > 0) {
+    schemas.push({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": faqData.map(f => ({
+        "@type": "Question",
+        "name": f.question,
+        "acceptedAnswer": { "@type": "Answer", "text": f.answer }
+      }))
     });
   }
 

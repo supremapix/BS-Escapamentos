@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Core Pages -->
   <url>
     <loc>https://www.bsescapamentos.com.br/</loc>
     <changefreq>weekly</changefreq>
@@ -36,8 +35,6 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-
-  <!-- Service Pages -->
   <url><loc>https://www.bsescapamentos.com.br/servicos/freios</loc><priority>0.85</priority></url>
   <url><loc>https://www.bsescapamentos.com.br/servicos/suspensao</loc><priority>0.85</priority></url>
   <url><loc>https://www.bsescapamentos.com.br/servicos/geometria-balanceamento</loc><priority>0.85</priority></url>
@@ -47,9 +44,7 @@
   <url><loc>https://www.bsescapamentos.com.br/servicos/cambio-automatico</loc><priority>0.85</priority></url>
   <url><loc>https://www.bsescapamentos.com.br/servicos/motores</loc><priority>0.85</priority></url>
   <url><loc>https://www.bsescapamentos.com.br/servicos/escapamentos</loc><priority>0.85</priority></url>
-
-  <!-- Blog Hub & Articles -->
-  <url><loc>https://www.bsescapamentos.com.br/blog</loc><priority>0.85</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/blog</loc><priority>0.85</priority><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://www.bsescapamentos.com.br/blog/como-saber-se-a-suspensao-precisa-de-avaliacao</loc><priority>0.7</priority></url>
   <url><loc>https://www.bsescapamentos.com.br/blog/quando-fazer-geometria-e-balanceamento</loc><priority>0.7</priority></url>
   <url><loc>https://www.bsescapamentos.com.br/blog/sinais-de-desgaste-nos-freios</loc><priority>0.7</priority></url>
@@ -64,8 +59,8 @@
   <url><loc>https://www.bsescapamentos.com.br/blog/manutencao-preventiva-do-escapamento-como-evitar-gastos</loc><priority>0.75</priority></url>
   <url><loc>https://www.bsescapamentos.com.br/blog/escapamento-com-problema-aumenta-consumo-de-combustivel</loc><priority>0.75</priority></url>
   <url><loc>https://www.bsescapamentos.com.br/blog/como-escolher-uma-oficina-de-escapamentos-em-curitiba</loc><priority>0.75</priority></url>
-
-  <!-- Primary Confirmed Neighborhoods and Cities -->
+  <url><loc>https://www.bsescapamentos.com.br/blog/escapamento-esportivo-em-curitiba-o-que-avaliar-antes-de-instalar</loc><lastmod>2026-12-11</lastmod><priority>0.75</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/blog/freio-fazendo-barulho-em-curitiba-o-que-pode-ser</loc><lastmod>2026-12-11</lastmod><priority>0.75</priority></url>
   <url><loc>https://www.bsescapamentos.com.br/local/novo-mundo</loc><priority>0.8</priority></url>
   <url><loc>https://www.bsescapamentos.com.br/local/cidade-industrial-de-curitiba</loc><priority>0.8</priority></url>
   <url><loc>https://www.bsescapamentos.com.br/local/neo-ville</loc><priority>0.8</priority></url>
@@ -111,4 +106,45 @@
   <url><loc>https://www.bsescapamentos.com.br/local/ganchinho</loc><priority>0.7</priority></url>
   <url><loc>https://www.bsescapamentos.com.br/local/caximba</loc><priority>0.7</priority></url>
   <url><loc>https://www.bsescapamentos.com.br/local/campo-de-santana</loc><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/campina-do-siqueira</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/ahu</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/alto-boqueirao</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/alto-da-gloria</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/atuba</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/augusta</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/bacacheri</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/bairro-alto</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/barreirinha</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/boa-vista</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/bom-retiro</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/butiatuvinha</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/cabral</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/cachoeira</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/capao-da-imbuia</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/cascatinha</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/hugo-lange</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/jardim-das-americas</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/jardim-social</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/juveve</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/lamenha-pequena</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/merces</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/mossungue</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/orleans</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/pilarzinho</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/riviera</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/santa-candida</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/santa-felicidade</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/santo-inacio</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/sao-braz</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/sao-francisco</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/sao-joao</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/sao-lourenco</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/sao-miguel</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/taboao</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/taruma</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/tingui</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/vista-alegre</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/cic-central</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/cic-norte</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.bsescapamentos.com.br/local/cic-sul</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
 </urlset>
