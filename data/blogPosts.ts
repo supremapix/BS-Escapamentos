@@ -1205,4 +1205,213 @@ export const BLOG_POSTS: BlogPost[] = [
       </div>
     `
   }
+,
+  // ARTIGO 17 — Luz da injeção acesa (hub: outras pessoas pesquisaram)
+  {
+    id: 17,
+    slug: "luz-da-injecao-acesa-em-curitiba-o-que-pode-ser",
+    title: "Luz da Injeção Acesa em Curitiba: O Que Pode Ser e Quando Parar o Carro",
+    metaTitle: "Luz da Injeção Acesa em Curitiba: O Que Pode Ser | BS CAR CENTER",
+    metaDescription: "Luz da injeção acesa ou piscando? Entenda a diferença, as causas mais comuns e como o scanner automotivo ajuda no diagnóstico no Novo Mundo, em Curitiba.",
+    excerpt: "Luz fixa não é a mesma coisa que luz piscando. Veja o que cada situação indica, as causas mais comuns e por que apagar o código sem diagnosticar não resolve.",
+    date: "15 Dez 2026",
+    datePublished: "2026-12-15",
+    dateModified: "2026-12-15",
+    category: "Injeção Eletrônica",
+    readingTime: "7 min",
+    keywords: ["luz da injeção acesa Curitiba", "luz de injeção piscando", "scanner automotivo Curitiba", "diagnóstico injeção eletrônica Novo Mundo", "check engine aceso o que fazer"],
+    image: "/blog/luz-da-injecao-acesa-em-curitiba.svg",
+    faq: [
+      { question: "Posso continuar dirigindo com a luz da injeção acesa?", answer: "Se a luz estiver fixa e o carro não apresentar perda de força, falha, superaquecimento ou cheiro forte de combustível, em geral é possível seguir com cautela até uma oficina para diagnóstico. Se a luz estiver piscando, ou houver falha intensa, perda de potência ou ruído anormal, reduza o esforço do motor e procure avaliação o quanto antes." },
+      { question: "O scanner diz exatamente qual peça trocar?", answer: "Não sozinho. O scanner lê o código de falha gravado na central e mostra parâmetros em tempo real, o que aponta o sistema envolvido. A confirmação da causa exige testes complementares, porque um mesmo código pode ter origens diferentes, como sensor, chicote, alimentação elétrica ou uma condição mecânica." },
+      { question: "Apagar a luz com o scanner resolve o problema?", answer: "Não. Apagar o código apenas limpa o registro; se a causa continuar presente, a luz volta a acender. O correto é diagnosticar, corrigir a causa e só então limpar a memória e confirmar que a falha não retorna em teste de rodagem." },
+      { question: "A BS CAR CENTER faz diagnóstico com scanner?", answer: "Sim. A BS CAR CENTER, na R. Pedro Gusso, 2340 - Novo Mundo, Curitiba - PR, trabalha com diagnóstico por scanner automotivo e sistema de injeção eletrônica. Telefone (41) 3268-3473 e WhatsApp (41) 99843-4800." }
+    ],
+    content: `
+      <div class="lead-box bg-blue-50 border-l-4 border-primary-blue p-5 rounded-r-2xl mb-6">
+        <p class="font-semibold text-gray-800 text-base leading-relaxed">
+          <strong>Resposta Direta ao Motorista:</strong> a luz da injeção acesa significa que a central eletrônica registrou uma falha no gerenciamento do motor ou no controle de emissões. Se ela estiver <strong>fixa</strong> e o carro estiver andando normalmente, dirija com cautela e agende o diagnóstico com scanner. Se estiver <strong>piscando</strong>, ou acompanhada de falha, perda de força, superaquecimento ou cheiro de combustível, reduza o esforço do motor e procure uma oficina sem demora, porque falha de combustão contínua pode danificar o catalisador.
+        </p>
+      </div>
+
+      <h2>O que a luz da injeção realmente indica</h2>
+      <p>A luz amarela em formato de motor no painel, também chamada de luz de avaria ou <em>check engine</em>, é comandada pela central de injeção quando algum sensor ou sistema trabalha fora dos parâmetros esperados. A central compara o tempo todo sinais de sensores, comandos enviados aos atuadores e o resultado observado no funcionamento do motor.</p>
+      <p>O ponto mais importante é este: <strong>a luz não diz qual peça está defeituosa</strong>. Ela apenas avisa que um código de falha foi gravado. Um código ligado à sonda lambda, por exemplo, pode ser reação a mistura incorreta, entrada falsa de ar, falha de ignição, pressão de combustível fora do padrão ou vazamento no escapamento — e não necessariamente defeito da própria sonda. Trocar peça só pelo código é o caminho mais curto para gastar duas vezes.</p>
+
+      <h2>Luz fixa ou piscando: a diferença que muda a urgência</h2>
+      <h3>Luz fixa</h3>
+      <p>Indica uma falha registrada ou ativa que precisa ser avaliada, mas que normalmente não está destruindo nada naquele instante. Pode ser desde algo simples, como tampa do tanque mal fechada em veículos com monitoramento do sistema evaporativo, até sensores, velas, bobinas ou bicos injetores. Mesmo assim, adiar por semanas pode transformar uma falha simples em consumo alto, perda de desempenho e desgaste de outros componentes.</p>
+      <h3>Luz piscando</h3>
+      <p>Em muitos veículos, a luz piscando indica falha de combustão relevante e contínua: um ou mais cilindros não estão queimando a mistura direito. Combustível não queimado chega ao escapamento e pode superaquecer e danificar o catalisador. Nesse caso, tire o pé do acelerador, evite subidas fortes, ultrapassagens e reboque, e procure avaliação o quanto antes. Se a luz parar de piscar e ficar fixa ao reduzir o esforço, siga devagar até a oficina.</p>
+
+      <h2>Causas mais comuns da luz da injeção acesa</h2>
+      <ul>
+        <li><strong>Ignição:</strong> velas gastas, cabos ou bobinas com defeito geram falha de combustão, trepidação e perda de força.</li>
+        <li><strong>Combustível:</strong> combustível de má qualidade, pressão inadequada ou bicos injetores sujos e com vazão irregular alteram a mistura.</li>
+        <li><strong>Sensores:</strong> sonda lambda, sensores de temperatura, rotação, fase e medição ou pressão de ar podem enviar leituras fora da faixa.</li>
+        <li><strong>Entrada falsa de ar:</strong> mangueiras rachadas, juntas e o corpo de borboleta podem deixar o motor aspirar ar não medido.</li>
+        <li><strong>Escapamento e catalisador:</strong> vazamentos antes da sonda e catalisador com eficiência abaixo do esperado também acendem a luz. Veja nosso guia sobre <a href="/blog/catalisador-com-defeito-sinais-e-cuidados">catalisador com defeito</a>.</li>
+        <li><strong>Parte elétrica:</strong> bateria fraca, tensão de carga incorreta, aterramentos e chicotes danificados confundem vários módulos ao mesmo tempo.</li>
+      </ul>
+
+      <h2>Como o diagnóstico com scanner é feito</h2>
+      <ol>
+        <li><strong>Leitura dos códigos:</strong> o scanner se conecta ao conector de diagnóstico e lê códigos atuais, pendentes e históricos gravados na central.</li>
+        <li><strong>Dados do momento da falha:</strong> parâmetros como rotação, temperatura e carga no instante do registro ajudam a reproduzir a condição.</li>
+        <li><strong>Parâmetros em tempo real:</strong> correções de combustível, leituras de sensores e comandos são acompanhados com o motor funcionando.</li>
+        <li><strong>Testes de confirmação:</strong> testes elétricos, de pressão e vazão de combustível, de estanqueidade da admissão e inspeção visual confirmam a causa antes da troca de qualquer peça.</li>
+        <li><strong>Correção e conferência:</strong> depois do reparo, a memória é limpa e um teste de rodagem confirma que a falha não retorna.</li>
+      </ol>
+      <p>É por isso que simplesmente apagar a luz não resolve: sem corrigir a causa, o código volta. Entenda também <a href="/blog/o-que-o-scanner-automotivo-consegue-identificar">o que o scanner automotivo consegue identificar</a> e conheça os serviços de <a href="/servicos/scanner-automotivo">scanner automotivo</a> e <a href="/servicos/injecao-eletronica">injeção eletrônica</a> da BS.</p>
+
+      <h2>O que observar e contar para a oficina</h2>
+      <p>Algumas informações aceleram muito o diagnóstico: a luz acendeu depois de abastecer? O carro falha, trepida ou perdeu força? O consumo aumentou? Há cheiro de combustível ou de ovo podre no escapamento? A luz apaga e volta sozinha? Anote essas respostas e passe para a equipe — elas ajudam a separar falha intermitente de defeito permanente.</p>
+      <p>Na <strong>BS CAR CENTER</strong>, no Novo Mundo, em Curitiba, o diagnóstico eletrônico faz parte da rotina do auto center, junto com freios, suspensão, geometria e balanceamento, troca de óleo, câmbio automático, motores e a especialidade histórica em escapamentos. Quem está no CIC, no Capão Raso ou no Pinheirinho chega com facilidade pela região da Pedro Gusso. Veja a página da <a href="/local/novo-mundo">oficina no Novo Mundo</a>.</p>
+
+      <h2>Outras pessoas pesquisaram</h2>
+      <ul>
+        <li><a href="/blog/o-que-o-scanner-automotivo-consegue-identificar">O que o scanner automotivo consegue identificar?</a></li>
+        <li><a href="/blog/catalisador-com-defeito-sinais-e-cuidados">Catalisador com defeito: sinais e cuidados</a></li>
+        <li><a href="/blog/escapamento-com-problema-aumenta-consumo-de-combustivel">Escapamento com problema aumenta o consumo de combustível?</a></li>
+        <li><a href="/servicos/injecao-eletronica">Injeção eletrônica em Curitiba</a></li>
+      </ul>
+
+      <h2>Perguntas Frequentes sobre a Luz da Injeção</h2>
+      <div class="faq-section space-y-4 my-6">
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">Posso continuar dirigindo com a luz da injeção acesa?</h3>
+          <p class="text-gray-700 text-sm">Se a luz estiver fixa e o carro não apresentar perda de força, falha, superaquecimento ou cheiro forte de combustível, em geral é possível seguir com cautela até uma oficina para diagnóstico. Se a luz estiver piscando, ou houver falha intensa, perda de potência ou ruído anormal, reduza o esforço do motor e procure avaliação o quanto antes.</p>
+        </div>
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">O scanner diz exatamente qual peça trocar?</h3>
+          <p class="text-gray-700 text-sm">Não sozinho. O scanner lê o código de falha gravado na central e mostra parâmetros em tempo real, o que aponta o sistema envolvido. A confirmação da causa exige testes complementares, porque um mesmo código pode ter origens diferentes, como sensor, chicote, alimentação elétrica ou uma condição mecânica.</p>
+        </div>
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">Apagar a luz com o scanner resolve o problema?</h3>
+          <p class="text-gray-700 text-sm">Não. Apagar o código apenas limpa o registro; se a causa continuar presente, a luz volta a acender. O correto é diagnosticar, corrigir a causa e só então limpar a memória e confirmar que a falha não retorna em teste de rodagem.</p>
+        </div>
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">A BS CAR CENTER faz diagnóstico com scanner?</h3>
+          <p class="text-gray-700 text-sm">Sim. A BS CAR CENTER, na R. Pedro Gusso, 2340 - Novo Mundo, Curitiba - PR, trabalha com diagnóstico por scanner automotivo e sistema de injeção eletrônica. Telefone (41) 3268-3473 e WhatsApp (41) 99843-4800.</p>
+        </div>
+      </div>
+
+      <div class="cta-box bg-slate-900 text-white p-6 md:p-8 rounded-2xl my-8 border-t-4 border-primary-yellow">
+        <h3 class="text-xl font-bold text-white mb-2">A luz da injeção acendeu no seu carro?</h3>
+        <p class="text-gray-300 text-sm mb-4">
+          Fale com a <strong>BS CAR CENTER</strong> e agende um diagnóstico na R. Pedro Gusso, 2340 - Novo Mundo, Curitiba - PR. Conte se a luz está fixa ou piscando e se o carro perdeu força.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a href="https://api.whatsapp.com/send?phone=5541998434800&text=Olá! A luz da injeção do meu carro acendeu e gostaria de agendar um diagnóstico com scanner na BS CAR CENTER." target="_blank" rel="noopener noreferrer" class="bg-primary-green hover:bg-green-600 text-white font-bold py-2.5 px-5 rounded-xl text-xs inline-flex items-center gap-2 shadow">
+            Falar com a Equipe no WhatsApp: (41) 99843-4800
+          </a>
+          <a href="/contato" class="bg-white/10 hover:bg-white/20 text-white font-bold py-2.5 px-5 rounded-xl text-xs inline-flex items-center gap-2 border border-white/20">
+            Contato e Localização
+          </a>
+        </div>
+      </div>
+    `
+  },
+  // ARTIGO 18 — Suspensão barulho em lombada (hub: outras pessoas pesquisaram)
+  {
+    id: 18,
+    slug: "suspensao-fazendo-barulho-em-lombada-em-curitiba",
+    title: "Suspensão Fazendo Barulho em Lombada em Curitiba: O Que Cada Som Indica",
+    metaTitle: "Suspensão Fazendo Barulho em Lombada em Curitiba | BS CAR CENTER",
+    metaDescription: "Toc-toc, batida seca ou rangido ao passar em lombada? Entenda o que bieletas, buchas, amortecedores e pivôs têm a ver com cada barulho, no Novo Mundo, em Curitiba.",
+    excerpt: "Cada barulho de suspensão tem uma assinatura: toc-toc repetitivo, batida seca, rangido de borracha ou estalo ao esterçar apontam para peças diferentes. Veja como diferenciar.",
+    date: "15 Dez 2026",
+    datePublished: "2026-12-15",
+    dateModified: "2026-12-15",
+    category: "Suspensão",
+    readingTime: "7 min",
+    keywords: ["suspensão fazendo barulho Curitiba", "barulho em lombada suspensão", "bieletas buchas amortecedor Curitiba", "revisão de suspensão Novo Mundo", "batida seca suspensão o que pode ser"],
+    image: "/blog/suspensao-fazendo-barulho-em-lombada.svg",
+    faq: [
+      { question: "Barulho na suspensão ao passar em lombada é perigoso?", answer: "Depende da peça. Bieletas e buchas da barra estabilizadora costumam ser mais ruído do que risco imediato, mas pivôs e terminais de direção com folga são itens de segurança e exigem avaliação sem demora. Só a inspeção no elevador separa um caso do outro com certeza." },
+      { question: "Preciso trocar os amortecedores dos dois lados?", answer: "Amortecedores trabalham em par no mesmo eixo; trocar um só pode deixar o carro com comportamento desigual nas frenagens e curvas. A recomendação técnica é avaliar o par e, quando houver desgaste, substituir os dois do mesmo eixo, conferindo também coxins, batentes e coifas." },
+      { question: "Depois de mexer na suspensão, precisa fazer geometria?", answer: "Quando são substituídas peças que influenciam os ângulos das rodas, como bandejas, pivôs, terminais ou amortecedores, a geometria deve ser conferida e ajustada para evitar desgaste irregular dos pneus e o carro puxando para um lado." },
+      { question: "A BS CAR CENTER revisa suspensão?", answer: "Sim. A BS CAR CENTER, na R. Pedro Gusso, 2340 - Novo Mundo, Curitiba - PR, faz revisão de amortecedores, molas, bandejas, buchas, pivôs e bieletas, além de geometria e balanceamento. Telefone (41) 3268-3473 e WhatsApp (41) 99843-4800." }
+    ],
+    content: `
+      <div class="lead-box bg-blue-50 border-l-4 border-primary-blue p-5 rounded-r-2xl mb-6">
+        <p class="font-semibold text-gray-800 text-base leading-relaxed">
+          <strong>Resposta Direta ao Motorista:</strong> barulho ao passar em lombada quase sempre é folga ou ressecamento em alguma articulação da suspensão. <strong>Toc-toc repetitivo</strong> em ondulações pequenas aponta para bieletas e buchas da barra estabilizadora. <strong>Batida seca</strong> em buraco ou na descida da lombada sugere amortecedor cansado ou batente deteriorado. <strong>Rangido de borracha</strong> indica buchas ressecadas. <strong>Estalo ao esterçar ou frear</strong> pede atenção a pivôs, coxins e terminais. A confirmação é feita com o carro no elevador, testando cada articulação.
+        </p>
+      </div>
+
+      <h2>Por que a lombada revela o problema</h2>
+      <p>A suspensão liga as rodas à carroceria com duas missões: absorver os impactos do piso e manter os pneus em contato com o chão. Molas sustentam o peso, amortecedores controlam o movimento das molas e um conjunto de articulações — bandejas, pivôs, terminais, buchas, barra estabilizadora e coxins — guia esse movimento.</p>
+      <p>A lombada comprime e estende a suspensão de forma rápida, dos dois lados ao mesmo tempo. É exatamente o movimento que faz uma folga pequena bater, uma bucha ressecada ranger e um amortecedor sem ação hidráulica chegar ao fim de curso com pancada. Por isso o barulho aparece primeiro em lombadas, juntas de dilatação e ruas de paralelepípedo, muito comuns em Curitiba.</p>
+
+      <h2>Traduza o barulho: o que cada som costuma indicar</h2>
+      <h3>Toc-toc ou chocalho em ondulações pequenas</h3>
+      <p>É a assinatura clássica das <strong>bieletas</strong> e das <strong>buchas da barra estabilizadora</strong>. As bieletas são hastes pequenas com pinos esféricos nas pontas; quando criam folga, cada ondulação faz a peça bater, mesmo em baixa velocidade e em piso quase liso. Costuma ser o reparo mais simples do conjunto, mas precisa ser confirmado, porque outros itens imitam o som.</p>
+      <h3>Batida seca em buraco fundo ou descendo a lombada</h3>
+      <p>Aponta para <strong>amortecedor</strong> com perda de ação ou para o kit de suspensão — coxim, batente e coifa — deteriorado. Sinais que acompanham: carro balançando mais do que o normal depois da lombada, frente mergulhando na frenagem e vazamento de óleo no corpo do amortecedor. Uma névoa leve de óleo pode ser normal com o tempo; óleo escorrendo e acumulando sujeira indica vedação comprometida.</p>
+      <h3>Rangido parecido com cama velha</h3>
+      <p>Geralmente é <strong>borracha ressecada</strong>: buchas de bandeja, buchas da barra estabilizadora, coxins e batentes que perderam a flexibilidade e atritam ao se deformar. Aparece mais em dias frios e secos, ao passar devagar pela lombada. Nem sempre significa peça no fim da vida, mas é sinal claro de envelhecimento que merece inspeção.</p>
+      <h3>Estalo ao esterçar, manobrar ou frear</h3>
+      <p>Estalo metálico ao virar o volante em manobra, ao frear em baixa velocidade ou ao passar na lombada na diagonal pede atenção a <strong>pivôs de bandeja, coxim do amortecedor e terminais de direção</strong>. Diferente da bieleta, pivô e terminal com folga são itens de segurança da direção: se o estalo vier acompanhado de volante impreciso, vibração ou o carro puxando, não adie a avaliação.</p>
+      <h3>Ronco que cresce com a velocidade</h3>
+      <p>Se o som não depende da lombada, e sim da velocidade, mudando ao fazer curvas, o suspeito muda para <strong>rolamento de roda</strong>. É outro diagnóstico, que também se confirma no elevador, girando a roda e ouvindo o conjunto.</p>
+
+      <h2>Como a inspeção é feita na oficina</h2>
+      <ol>
+        <li><strong>Teste de rodagem e relato:</strong> em que situação o barulho aparece — lombada, curva, frenagem, um lado só ou os dois.</li>
+        <li><strong>Carro no elevador:</strong> inspeção visual de amortecedores, molas, coifas, buchas rachadas e vazamentos.</li>
+        <li><strong>Teste de folgas:</strong> cada articulação é forçada com alavanca técnica para revelar folga em pivôs, terminais e bieletas.</li>
+        <li><strong>Orçamento antes do serviço:</strong> com a peça identificada, o motorista sabe o que será trocado e por quê, sem troca de peça boa no escuro.</li>
+        <li><strong>Geometria ao final:</strong> quando a intervenção mexe nos ângulos das rodas, a <a href="/servicos/geometria-balanceamento">geometria e o balanceamento</a> fecham o serviço.</li>
+      </ol>
+      <p>Vale lembrar que nem todo barulho embaixo do carro é suspensão: escapamento solto e defletor de calor também batem em lombada. Nosso guia sobre <a href="/blog/barulho-metalico-embaixo-do-carro-escapamento-suspensao-ou-defletor">barulho metálico embaixo do carro</a> ajuda a diferenciar, e o artigo <a href="/blog/como-saber-se-a-suspensao-precisa-de-avaliacao">como saber se a suspensão precisa de avaliação</a> reúne os sinais gerais de desgaste.</p>
+
+      <h2>Não deixe o barulho virar desgaste de pneu</h2>
+      <p>Folga na suspensão altera os ângulos das rodas enquanto o carro roda. O resultado aparece no pneu: desgaste irregular, em escamas ou só de um lado, além de instabilidade em curvas e frenagens mais longas. Resolver a peça certa cedo costuma sair mais barato do que trocar pneu antes da hora e ainda ter que fazer a suspensão depois.</p>
+      <p>Na <strong>BS CAR CENTER</strong>, no Novo Mundo, em Curitiba, a revisão de <a href="/servicos/suspensao">suspensão</a> cobre amortecedores, molas, bandejas, buchas, pivôs e bieletas, dentro de um auto center completo com freios, scanner, injeção eletrônica, troca de óleo, câmbio automático, motores e escapamentos. Quem mora no CIC, no Capão Raso ou no Pinheirinho está a poucos minutos pela Pedro Gusso. Veja a página da <a href="/local/novo-mundo">oficina no Novo Mundo</a>.</p>
+
+      <h2>Outras pessoas pesquisaram</h2>
+      <ul>
+        <li><a href="/blog/como-saber-se-a-suspensao-precisa-de-avaliacao">Como saber se a suspensão precisa de avaliação?</a></li>
+        <li><a href="/blog/quando-fazer-geometria-e-balanceamento">Quando fazer geometria e balanceamento?</a></li>
+        <li><a href="/blog/barulho-metalico-embaixo-do-carro-escapamento-suspensao-ou-defletor">Barulho metálico embaixo do carro: escapamento, suspensão ou defletor?</a></li>
+        <li><a href="/servicos/suspensao">Revisão de suspensão em Curitiba</a></li>
+      </ul>
+
+      <h2>Perguntas Frequentes sobre Barulho na Suspensão</h2>
+      <div class="faq-section space-y-4 my-6">
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">Barulho na suspensão ao passar em lombada é perigoso?</h3>
+          <p class="text-gray-700 text-sm">Depende da peça. Bieletas e buchas da barra estabilizadora costumam ser mais ruído do que risco imediato, mas pivôs e terminais de direção com folga são itens de segurança e exigem avaliação sem demora. Só a inspeção no elevador separa um caso do outro com certeza.</p>
+        </div>
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">Preciso trocar os amortecedores dos dois lados?</h3>
+          <p class="text-gray-700 text-sm">Amortecedores trabalham em par no mesmo eixo; trocar um só pode deixar o carro com comportamento desigual nas frenagens e curvas. A recomendação técnica é avaliar o par e, quando houver desgaste, substituir os dois do mesmo eixo, conferindo também coxins, batentes e coifas.</p>
+        </div>
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">Depois de mexer na suspensão, precisa fazer geometria?</h3>
+          <p class="text-gray-700 text-sm">Quando são substituídas peças que influenciam os ângulos das rodas, como bandejas, pivôs, terminais ou amortecedores, a geometria deve ser conferida e ajustada para evitar desgaste irregular dos pneus e o carro puxando para um lado.</p>
+        </div>
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">A BS CAR CENTER revisa suspensão?</h3>
+          <p class="text-gray-700 text-sm">Sim. A BS CAR CENTER, na R. Pedro Gusso, 2340 - Novo Mundo, Curitiba - PR, faz revisão de amortecedores, molas, bandejas, buchas, pivôs e bieletas, além de geometria e balanceamento. Telefone (41) 3268-3473 e WhatsApp (41) 99843-4800.</p>
+        </div>
+      </div>
+
+      <div class="cta-box bg-slate-900 text-white p-6 md:p-8 rounded-2xl my-8 border-t-4 border-primary-yellow">
+        <h3 class="text-xl font-bold text-white mb-2">Seu carro bate ou range em lombada?</h3>
+        <p class="text-gray-300 text-sm mb-4">
+          Fale com a <strong>BS CAR CENTER</strong> e agende uma inspeção de suspensão na R. Pedro Gusso, 2340 - Novo Mundo, Curitiba - PR. Descreva o barulho e em que situação ele aparece.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a href="https://api.whatsapp.com/send?phone=5541998434800&text=Olá! Meu carro está fazendo barulho na suspensão ao passar em lombada e gostaria de agendar uma inspeção na BS CAR CENTER." target="_blank" rel="noopener noreferrer" class="bg-primary-green hover:bg-green-600 text-white font-bold py-2.5 px-5 rounded-xl text-xs inline-flex items-center gap-2 shadow">
+            Falar com a Equipe no WhatsApp: (41) 99843-4800
+          </a>
+          <a href="/contato" class="bg-white/10 hover:bg-white/20 text-white font-bold py-2.5 px-5 rounded-xl text-xs inline-flex items-center gap-2 border border-white/20">
+            Contato e Localização
+          </a>
+        </div>
+      </div>
+    `
+  }
 ];

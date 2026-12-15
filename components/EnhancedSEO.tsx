@@ -41,6 +41,10 @@ const EnhancedSEO: React.FC<EnhancedSEOProps> = ({
   faqData,
   articleData
 }) => {
+  // og:image precisa ser absoluta e JPG/PNG para o WhatsApp exibir (nunca SVG/relativo)
+  const ogImage = image.startsWith('http') && !image.toLowerCase().includes('.svg')
+    ? image
+    : `${COMPANY_INFO.siteUrl}/og-image.png`;
   const cleanPath = canonicalPath.startsWith('/') ? canonicalPath : `/${canonicalPath}`;
   const fullUrl = `${COMPANY_INFO.siteUrl}${cleanPath === '/' ? '/' : cleanPath.replace(/\/$/, '')}`;
 
@@ -65,7 +69,7 @@ const EnhancedSEO: React.FC<EnhancedSEOProps> = ({
     "@id": `${COMPANY_INFO.siteUrl}/#business`,
     "name": COMPANY_INFO.name,
     "alternateName": COMPANY_INFO.historicalName,
-    "image": image,
+    "image": ogImage,
     "url": COMPANY_INFO.siteUrl,
     "telephone": COMPANY_INFO.whatsappDisplay,
     "email": COMPANY_INFO.email,
@@ -135,7 +139,7 @@ const EnhancedSEO: React.FC<EnhancedSEOProps> = ({
       },
       "headline": articleData?.headline || title,
       "description": description,
-      "image": [image],
+      "image": [ogImage],
       "datePublished": articleData?.datePublished,
       "dateModified": articleData?.dateModified || articleData?.datePublished,
       "author": {
@@ -218,7 +222,10 @@ const EnhancedSEO: React.FC<EnhancedSEOProps> = ({
       <meta property="og:url" content={fullUrl} />
       <meta property="og:title" content={displayTitle} />
       <meta property="og:description" content={description} />
-      <meta property="og:image" content={image} />
+      <meta property="og:image" content={ogImage} />
+      <meta property="og:image:width" content="1200" />
+      <meta property="og:image:height" content="630" />
+      <meta property="og:image:type" content="image/png" />
       <meta property="og:site_name" content={COMPANY_INFO.name} />
       <meta property="og:locale" content="pt_BR" />
 
@@ -227,7 +234,7 @@ const EnhancedSEO: React.FC<EnhancedSEOProps> = ({
       <meta name="twitter:url" content={fullUrl} />
       <meta name="twitter:title" content={displayTitle} />
       <meta name="twitter:description" content={description} />
-      <meta name="twitter:image" content={image} />
+      <meta name="twitter:image" content={ogImage} />
 
       {/* Structured Data */}
       {schemas.map((s, idx) => (
