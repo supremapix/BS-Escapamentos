@@ -73,16 +73,18 @@ const BlogPost: React.FC = () => {
 
           <article className="bg-white rounded-3xl shadow-sm border border-gray-200 overflow-hidden mb-12">
 
-            {/* Header Image */}
-            <div className="relative h-64 md:h-80 w-full">
+            {/* Header Image: imagens locais /blog/*.svg têm rodapé com logo/telefone/endereço e não podem ser cortadas */}
+            <div className={post.image.startsWith('/blog/') ? "relative w-full bg-primary-dark" : "relative h-64 md:h-80 w-full"}>
               <img
                 src={post.image}
                 alt={post.title}
-                className="w-full h-full object-cover"
+                className={post.image.startsWith('/blog/') ? "w-full h-auto block" : "w-full h-full object-cover"}
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent"></div>
+              {!post.image.startsWith('/blog/') && (
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent"></div>
+              )}
 
-              <div className="absolute bottom-0 left-0 p-6 md:p-8 w-full text-white">
+              <div className={post.image.startsWith('/blog/') ? "relative p-6 md:p-8 w-full text-white bg-primary-dark" : "absolute bottom-0 left-0 p-6 md:p-8 w-full text-white"}>
                 <div className="flex flex-wrap items-center gap-2 mb-3">
                   <div className="inline-flex items-center gap-1.5 text-xs font-bold bg-primary-yellow text-primary-dark px-3 py-1 rounded-full">
                     <Calendar size={13} />
