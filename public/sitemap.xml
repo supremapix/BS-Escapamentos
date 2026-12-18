@@ -63,7 +63,17 @@
   <url><loc>https://www.bsescapamentos.com.br/blog/freio-fazendo-barulho-em-curitiba-o-que-pode-ser</loc><lastmod>2026-12-11</lastmod><priority>0.75</priority></url>
   <url><loc>https://www.bsescapamentos.com.br/blog/luz-da-injecao-acesa-em-curitiba-o-que-pode-ser</loc><lastmod>2026-12-15</lastmod><priority>0.75</priority></url>
   <url><loc>https://www.bsescapamentos.com.br/blog/suspensao-fazendo-barulho-em-lombada-em-curitiba</loc><lastmod>2026-12-15</lastmod><priority>0.75</priority></url>
-  <url><loc>https://www.bsescapamentos.com.br/local/novo-mundo</loc><priority>0.8</priority></url>
+    <url>
+    <loc>https://www.bsescapamentos.com.br/blog/troca-de-oleo-em-curitiba-quando-trocar-o-oleo-do-motor</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://www.bsescapamentos.com.br/blog/cambio-automatico-dando-tranco-em-curitiba-o-que-pode-ser</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.75</priority>
+  </url>
+<url><loc>https://www.bsescapamentos.com.br/local/novo-mundo</loc><priority>0.8</priority></url>
   <url><loc>https://www.bsescapamentos.com.br/local/cidade-industrial-de-curitiba</loc><priority>0.8</priority></url>
   <url><loc>https://www.bsescapamentos.com.br/local/neo-ville</loc><priority>0.8</priority></url>
   <url><loc>https://www.bsescapamentos.com.br/local/capao-raso</loc><priority>0.75</priority></url>

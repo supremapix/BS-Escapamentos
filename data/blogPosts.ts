@@ -1413,5 +1413,203 @@ export const BLOG_POSTS: BlogPost[] = [
         </div>
       </div>
     `
+  },
+  {
+    id: 19,
+    slug: "troca-de-oleo-em-curitiba-quando-trocar-o-oleo-do-motor",
+    title: "Troca de Óleo em Curitiba: Quando Trocar o Óleo do Motor e o Que Conferir Junto",
+    metaTitle: "Troca de Óleo em Curitiba: Quando Trocar | BS CAR CENTER",
+    metaDescription: "Quando trocar o óleo do motor? Entenda intervalo por quilometragem e por tempo, uso severo em Curitiba, filtro, viscosidade e o que conferir junto no Novo Mundo.",
+    excerpt: "Óleo se troca por quilometragem OU por tempo — o que vencer primeiro. Veja os sinais de óleo vencido, o que é uso severo e por que o filtro entra em toda troca.",
+    date: "18 Dez 2026",
+    datePublished: "2026-12-18",
+    dateModified: "2026-12-18",
+    category: "Troca de Óleo",
+    readingTime: "7 min",
+    keywords: ["troca de óleo em Curitiba", "quando trocar o óleo do motor", "troca de óleo Novo Mundo Curitiba", "óleo vencido o que acontece", "troca de óleo e filtro Curitiba"],
+    image: "/blog/troca-de-oleo-em-curitiba.svg",
+    faq: [
+      { question: "Troca de óleo é por quilometragem ou por tempo?", answer: "Pelos dois critérios: vale o que vencer primeiro, conforme o manual do veículo. Mesmo rodando pouco, o óleo envelhece, oxida e perde aditivos com o tempo, por isso carro que fica muito parado ou só faz trajetos curtos também precisa trocar no prazo de tempo indicado pelo fabricante." },
+      { question: "Precisa trocar o filtro de óleo em toda troca?", answer: "Sim. O filtro retém as impurezas do óleo usado; manter o filtro velho contamina o óleo novo e reduz a eficiência da filtragem desde o primeiro dia. A boa prática é trocar óleo e filtro de óleo juntos, e aproveitar para conferir filtro de ar e nível dos demais fluidos." },
+      { question: "Posso completar o óleo em vez de trocar?", answer: "Completar serve apenas como medida temporária quando o nível baixa entre trocas — e baixar com frequência pode indicar consumo ou vazamento que precisa ser investigado. Completar não renova os aditivos nem remove os contaminantes acumulados no óleo velho, portanto não substitui a troca completa no intervalo correto." },
+      { question: "A BS CAR CENTER faz troca de óleo em Curitiba?", answer: "Sim. A BS CAR CENTER, na R. Pedro Gusso, 2340 - Novo Mundo, Curitiba - PR, faz troca de óleo do motor e do câmbio automático, com conferência de filtros e fluidos. Telefone (41) 3268-3473 e WhatsApp (41) 99843-4800." }
+    ],
+    content: `
+      <div class="lead-box bg-blue-50 border-l-4 border-primary-blue p-5 rounded-r-2xl mb-6">
+        <p class="font-semibold text-gray-800 text-base leading-relaxed">
+          <strong>Resposta Direta ao Motorista:</strong> troque o óleo do motor no intervalo do manual do seu carro — por <strong>quilometragem ou por tempo, o que vencer primeiro</strong> — usando a viscosidade e a especificação indicadas pelo fabricante, e troque o <strong>filtro de óleo junto em toda troca</strong>. Quem roda em Curitiba em trajetos curtos, com trânsito pesado e motor que mal esquenta, está em <strong>uso severo</strong> e deve seguir o intervalo reduzido do manual, mesmo que a quilometragem pareça baixa.
+        </p>
+      </div>
+
+      <h2>Por que o óleo vence mesmo com o carro rodando pouco</h2>
+      <p>O óleo do motor lubrifica, limpa, veda e ajuda a refrigerar as partes internas. Com o uso, ele acumula fuligem, resíduos de combustão e umidade, e os aditivos que protegem contra desgaste e oxidação vão se esgotando. Esse envelhecimento acontece com o motor girando <em>e</em> com o tempo passando: óleo parado dentro do cárter também oxida. É por isso que todo manual traz dois limites — quilometragem e meses — e manda respeitar o primeiro que chegar.</p>
+      <p>Na prática curitibana, muita gente roda pouco por dia: casa no Novo Mundo, trabalho no CIC ou no Centro, trajetos de poucos quilômetros com o motor ainda frio. Nesse ciclo, o combustível e a umidade que entram no óleo não evaporam por completo, o que acelera a degradação. O manual chama isso de uso severo e prevê intervalo menor — seguir só a quilometragem, nesses casos, é trocar tarde demais.</p>
+
+      <h2>Sinais de que o óleo já passou do ponto</h2>
+      <ul>
+        <li><strong>Óleo muito escuro e grosso na vareta:</strong> óleo novo é âmbar e fluido; óleo saturado fica quase preto e perde a fluidez entre os dedos.</li>
+        <li><strong>Nível baixando entre trocas:</strong> consumo crescente pode indicar desgaste interno ou vazamento — completar sem investigar esconde o problema.</li>
+        <li><strong>Motor mais áspero e ruidoso na partida a frio:</strong> nas manhãs frias de Curitiba, óleo degradado demora mais a circular e proteger as peças.</li>
+        <li><strong>Luz de pressão do óleo ou de manutenção acesa:</strong> sinal de painel nunca é enfeite; com luz de pressão, pare o motor e procure avaliação.</li>
+        <li><strong>Prazo vencido no adesivo do para-brisa:</strong> se a data ou a quilometragem da última troca já passou, não há sinal mais claro do que esse.</li>
+      </ul>
+
+      <h2>O que uma troca de óleo bem feita inclui</h2>
+      <ol>
+        <li><strong>Especificação correta:</strong> viscosidade e norma do fabricante do veículo — óleo “parecido” não é a mesma coisa, principalmente em motores modernos com turbo e comando variável.</li>
+        <li><strong>Filtro de óleo novo:</strong> sempre junto com o óleo, sem exceção.</li>
+        <li><strong>Conferência de filtros e fluidos:</strong> filtro de ar do motor, filtro de cabine, fluido de freio, arrefecimento e nível do óleo do câmbio entram na inspeção visual da revisão.</li>
+        <li><strong>Inspeção embaixo do carro:</strong> com o carro no elevador, vazamentos, coifas e o estado do escapamento aparecem cedo — veja também nosso guia de <a href="/servicos/troca-de-oleo">troca de óleo</a> e o artigo sobre <a href="/blog/escapamento-fazendo-barulho-o-que-observar">escapamento fazendo barulho</a>.</li>
+        <li><strong>Registro da próxima troca:</strong> quilometragem e data anotadas para o motorista não depender da memória.</li>
+      </ol>
+      <p>Troca de óleo também é a porta de entrada da manutenção preventiva: é nela que freios gastos, buchas ressecadas e início de vazamento costumam ser flagrados antes de virarem pane. Nosso artigo sobre <a href="/blog/sinais-de-desgaste-nos-freios">sinais de desgaste nos freios</a> mostra o que mais vale conferir na mesma visita.</p>
+
+      <h2>Troca de óleo no Novo Mundo, em Curitiba</h2>
+      <p>Na <strong>BS CAR CENTER</strong>, no Novo Mundo, em Curitiba, a <a href="/servicos/troca-de-oleo">troca de óleo</a> faz parte de um auto center completo: freios, suspensão, geometria e balanceamento, scanner, injeção eletrônica, câmbio automático, motores e escapamentos. Quem mora no CIC, no Capão Raso ou no Pinheirinho chega em poucos minutos pela Pedro Gusso. Veja a página da <a href="/local/novo-mundo">oficina no Novo Mundo</a> e, se o seu carro é automático, leia também <a href="/blog/troca-de-oleo-de-cambio-automatico-quando-avaliar">quando avaliar a troca de óleo do câmbio automático</a>.</p>
+
+      <h2>Outras pessoas pesquisaram</h2>
+      <ul>
+        <li><a href="/blog/troca-de-oleo-de-cambio-automatico-quando-avaliar">Troca de óleo de câmbio automático: quando avaliar?</a></li>
+        <li><a href="/blog/cambio-automatico-dando-tranco-em-curitiba-o-que-pode-ser">Câmbio automático dando tranco em Curitiba: o que pode ser</a></li>
+        <li><a href="/blog/luz-da-injecao-acesa-em-curitiba-o-que-pode-ser">Luz da injeção acesa em Curitiba: o que pode ser</a></li>
+        <li><a href="/servicos/troca-de-oleo">Troca de óleo em Curitiba</a></li>
+      </ul>
+
+      <h2>Perguntas Frequentes sobre Troca de Óleo</h2>
+      <div class="faq-section space-y-4 my-6">
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">Troca de óleo é por quilometragem ou por tempo?</h3>
+          <p class="text-gray-700 text-sm">Pelos dois critérios: vale o que vencer primeiro, conforme o manual do veículo. Mesmo rodando pouco, o óleo envelhece, oxida e perde aditivos com o tempo, por isso carro que só faz trajetos curtos também precisa trocar no prazo de tempo indicado pelo fabricante.</p>
+        </div>
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">Precisa trocar o filtro de óleo em toda troca?</h3>
+          <p class="text-gray-700 text-sm">Sim. O filtro retém as impurezas do óleo usado; manter o filtro velho contamina o óleo novo desde o primeiro dia. A boa prática é trocar óleo e filtro juntos e aproveitar para conferir filtro de ar e os demais fluidos.</p>
+        </div>
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">Posso completar o óleo em vez de trocar?</h3>
+          <p class="text-gray-700 text-sm">Completar é medida temporária quando o nível baixa entre trocas — e baixar com frequência pode indicar consumo ou vazamento. Completar não renova aditivos nem remove contaminantes, portanto não substitui a troca completa no intervalo correto.</p>
+        </div>
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">A BS CAR CENTER faz troca de óleo em Curitiba?</h3>
+          <p class="text-gray-700 text-sm">Sim. A BS CAR CENTER, na R. Pedro Gusso, 2340 - Novo Mundo, Curitiba - PR, faz troca de óleo do motor e do câmbio automático, com conferência de filtros e fluidos. Telefone (41) 3268-3473 e WhatsApp (41) 99843-4800.</p>
+        </div>
+      </div>
+
+      <div class="cta-box bg-slate-900 text-white p-6 md:p-8 rounded-2xl my-8 border-t-4 border-primary-yellow">
+        <h3 class="text-xl font-bold text-white mb-2">Óleo vencido ou na dúvida do prazo?</h3>
+        <p class="text-gray-300 text-sm mb-4">
+          Fale com a <strong>BS CAR CENTER</strong> e agende sua troca de óleo na R. Pedro Gusso, 2340 - Novo Mundo, Curitiba - PR. Informe modelo, ano e quilometragem do carro.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a href="https://api.whatsapp.com/send?phone=5541998434800&text=Olá! Gostaria de agendar uma troca de óleo na BS CAR CENTER." target="_blank" rel="noopener noreferrer" class="bg-primary-green hover:bg-green-600 text-white font-bold py-2.5 px-5 rounded-xl text-xs inline-flex items-center gap-2 shadow">
+            Falar com a Equipe no WhatsApp: (41) 99843-4800
+          </a>
+          <a href="/contato" class="bg-white/10 hover:bg-white/20 text-white font-bold py-2.5 px-5 rounded-xl text-xs inline-flex items-center gap-2 border border-white/20">
+            Contato e Localização
+          </a>
+        </div>
+      </div>
+    `
+  },
+  {
+    id: 20,
+    slug: "cambio-automatico-dando-tranco-em-curitiba-o-que-pode-ser",
+    title: "Câmbio Automático Dando Tranco em Curitiba: O Que Pode Ser e Quando Avaliar",
+    metaTitle: "Câmbio Automático Dando Tranco em Curitiba | BS CAR CENTER",
+    metaDescription: "Câmbio automático dando tranco, demorando a engatar ou patinando? Entenda as causas mais comuns, o papel do óleo do câmbio e quando procurar avaliação no Novo Mundo, em Curitiba.",
+    excerpt: "Tranco na troca de marcha nem sempre é câmbio quebrado: óleo vencido, nível baixo e parte eletrônica entram na lista. Veja os sinais que pedem avaliação rápida.",
+    date: "18 Dez 2026",
+    datePublished: "2026-12-18",
+    dateModified: "2026-12-18",
+    category: "Câmbio Automático",
+    readingTime: "7 min",
+    keywords: ["câmbio automático dando tranco Curitiba", "câmbio automático tranco na troca de marcha", "troca de óleo câmbio automático Curitiba", "câmbio patinando o que pode ser", "oficina câmbio automático Novo Mundo"],
+    image: "/blog/cambio-automatico-dando-tranco.svg",
+    faq: [
+      { question: "Câmbio automático dando tranco significa que ele quebrou?", answer: "Não necessariamente. Trancos podem vir de óleo do câmbio vencido ou com nível baixo, de solenoides e sensores, de coxins do motor e do câmbio ressecados ou do desgaste interno de embreagens. Só o diagnóstico — com scanner, teste de rodagem e inspeção do óleo — separa uma manutenção corretiva simples de um reparo interno maior." },
+      { question: "Trocar o óleo do câmbio resolve o tranco?", answer: "Quando a causa é óleo degradado ou nível incorreto, a troca com o fluido da especificação correta pode melhorar bastante o comportamento. Mas, se já houver desgaste interno avançado, a troca sozinha não reverte o dano. Por isso a avaliação vem antes: trocar o fluido sem diagnosticar pode mascarar o sintoma por pouco tempo." },
+      { question: "Posso continuar rodando com o câmbio dando tranco?", answer: "Rodar por muito tempo com trancos tende a acelerar o desgaste interno e transformar uma correção mais simples em reparo maior. Se houver patinação, demora para engatar, luz de avaria acesa ou modo de emergência (câmbio travado em uma marcha), procure avaliação sem demora." },
+      { question: "A BS CAR CENTER avalia câmbio automático em Curitiba?", answer: "Sim. A BS CAR CENTER, na R. Pedro Gusso, 2340 - Novo Mundo, Curitiba - PR, trabalha com câmbio automático, troca de óleo de câmbio automático e diagnóstico com scanner. Telefone (41) 3268-3473 e WhatsApp (41) 99843-4800." }
+    ],
+    content: `
+      <div class="lead-box bg-blue-50 border-l-4 border-primary-blue p-5 rounded-r-2xl mb-6">
+        <p class="font-semibold text-gray-800 text-base leading-relaxed">
+          <strong>Resposta Direta ao Motorista:</strong> câmbio automático dando tranco costuma ter relação com <strong>óleo do câmbio vencido ou com nível baixo</strong>, com <strong>solenoides, sensores e parte eletrônica</strong>, com <strong>coxins ressecados</strong> ou com <strong>desgaste interno</strong> — e só o diagnóstico com scanner, teste de rodagem e inspeção do óleo diz qual é o seu caso. Quanto mais cedo avaliar, maior a chance de a correção ser simples; insistir rodando com tranco acelera o desgaste.
+        </p>
+      </div>
+
+      <h2>Como o tranco aparece: cada sintoma conta uma história</h2>
+      <ul>
+        <li><strong>Tranco ao engatar D ou R com o carro frio:</strong> nas manhãs frias de Curitiba, óleo velho e viscoso demora a pressurizar o sistema; se o tranco some com o câmbio quente, o fluido é o primeiro suspeito.</li>
+        <li><strong>Soco na troca de uma marcha específica:</strong> quando o tranco acontece sempre na mesma passagem (por exemplo, só de 2ª para 3ª), a investigação mira solenoide, corpo de válvulas e o conjunto daquela marcha.</li>
+        <li><strong>Demora para engatar e “buraco” ao acelerar:</strong> o motor sobe de giro e o carro demora a responder — sinal clássico de nível baixo, pressão insuficiente ou patinação.</li>
+        <li><strong>Patinação:</strong> rotação sobe sem o carro ganhar velocidade na mesma proporção; é sintoma que pede avaliação rápida, porque gera calor e desgaste acelerado.</li>
+        <li><strong>Câmbio travado em uma marcha (modo de emergência):</strong> a central limita o funcionamento para proteger o conjunto; normalmente vem acompanhado de luz de avaria e código gravado no scanner.</li>
+      </ul>
+
+      <h2>As causas mais comuns, da mais simples à mais séria</h2>
+      <ol>
+        <li><strong>Óleo do câmbio vencido ou fora da especificação:</strong> o fluido automático lubrifica, refrigera e comanda as trocas por pressão; degradado, ele muda o comportamento de todo o conjunto. Veja nosso guia de <a href="/blog/troca-de-oleo-de-cambio-automatico-quando-avaliar">troca de óleo de câmbio automático: quando avaliar</a>.</li>
+        <li><strong>Nível baixo por vazamento:</strong> retentores e juntas envelhecem; nível baixo gera tranco, patinação e superaquecimento.</li>
+        <li><strong>Coxins do motor e do câmbio:</strong> coxim estourado deixa o conjunto se mover e transforma troca normal em solavanco sentido na carroceria — nem todo “tranco de câmbio” nasce dentro do câmbio.</li>
+        <li><strong>Solenoides, sensores e chicote:</strong> a parte eletroeletrônica comanda as trocas; falha aqui gera código no scanner e comportamento irregular, como mostramos no artigo sobre <a href="/blog/o-que-o-scanner-automotivo-consegue-identificar">o que o scanner automotivo consegue identificar</a>.</li>
+        <li><strong>Desgaste interno de embreagens e freios do câmbio:</strong> estágio avançado, geralmente após longo período rodando com os sintomas acima ignorados.</li>
+      </ol>
+
+      <h2>Como é feita a avaliação na oficina</h2>
+      <ol>
+        <li><strong>Entrevista e teste de rodagem:</strong> em que situação o tranco aparece — frio ou quente, em qual marcha, subindo ou descendo — orienta todo o diagnóstico.</li>
+        <li><strong>Scanner no módulo do câmbio e do motor:</strong> códigos de falha e parâmetros ao vivo apontam o sistema envolvido; falhas de motor também afetam o comportamento do câmbio.</li>
+        <li><strong>Inspeção do óleo:</strong> nível, cor e cheiro do fluido contam quanto ele já trabalhou e se há contaminação.</li>
+        <li><strong>Inspeção no elevador:</strong> vazamentos, coxins e folgas entram na mesma conferência, junto com o serviço de <a href="/servicos/cambio-automatico">câmbio automático</a>.</li>
+      </ol>
+      <p>Um cuidado importante: trocar o óleo do câmbio “no escuro”, sem diagnóstico, não é atalho. Se o problema for eletrônico ou mecânico, o fluido novo não corrige — e o sintoma volta. A ordem certa é diagnosticar, corrigir a causa e aí sim renovar o fluido na especificação correta, como fazemos também na <a href="/blog/troca-de-oleo-em-curitiba-quando-trocar-o-oleo-do-motor">troca de óleo do motor</a>.</p>
+
+      <h2>Avaliação de câmbio automático no Novo Mundo, em Curitiba</h2>
+      <p>Na <strong>BS CAR CENTER</strong>, no Novo Mundo, em Curitiba, o <a href="/servicos/cambio-automatico">câmbio automático</a> é atendido dentro de um auto center completo: scanner, injeção eletrônica, troca de óleo de motor e de câmbio, freios, suspensão, geometria e balanceamento, motores e escapamentos. Quem mora no CIC, no Capão Raso ou no Pinheirinho está a poucos minutos pela Pedro Gusso. Veja a página da <a href="/local/novo-mundo">oficina no Novo Mundo</a>.</p>
+
+      <h2>Outras pessoas pesquisaram</h2>
+      <ul>
+        <li><a href="/blog/troca-de-oleo-de-cambio-automatico-quando-avaliar">Troca de óleo de câmbio automático: quando avaliar?</a></li>
+        <li><a href="/blog/troca-de-oleo-em-curitiba-quando-trocar-o-oleo-do-motor">Troca de óleo em Curitiba: quando trocar o óleo do motor</a></li>
+        <li><a href="/blog/o-que-o-scanner-automotivo-consegue-identificar">O que o scanner automotivo consegue identificar?</a></li>
+        <li><a href="/servicos/cambio-automatico">Câmbio automático em Curitiba</a></li>
+      </ul>
+
+      <h2>Perguntas Frequentes sobre Câmbio Automático com Tranco</h2>
+      <div class="faq-section space-y-4 my-6">
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">Câmbio automático dando tranco significa que ele quebrou?</h3>
+          <p class="text-gray-700 text-sm">Não necessariamente. Trancos podem vir de óleo vencido ou com nível baixo, de solenoides e sensores, de coxins ressecados ou de desgaste interno. Só o diagnóstico com scanner, teste de rodagem e inspeção do óleo separa uma correção simples de um reparo interno maior.</p>
+        </div>
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">Trocar o óleo do câmbio resolve o tranco?</h3>
+          <p class="text-gray-700 text-sm">Quando a causa é óleo degradado ou nível incorreto, a troca com o fluido da especificação correta pode melhorar bastante. Se já houver desgaste interno avançado, a troca sozinha não reverte o dano — por isso a avaliação vem antes da troca.</p>
+        </div>
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">Posso continuar rodando com o câmbio dando tranco?</h3>
+          <p class="text-gray-700 text-sm">Por muito tempo, não: os trancos aceleram o desgaste interno. Se houver patinação, demora para engatar, luz de avaria acesa ou câmbio travado em uma marcha, procure avaliação sem demora.</p>
+        </div>
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">A BS CAR CENTER avalia câmbio automático em Curitiba?</h3>
+          <p class="text-gray-700 text-sm">Sim. A BS CAR CENTER, na R. Pedro Gusso, 2340 - Novo Mundo, Curitiba - PR, trabalha com câmbio automático, troca de óleo de câmbio automático e diagnóstico com scanner. Telefone (41) 3268-3473 e WhatsApp (41) 99843-4800.</p>
+        </div>
+      </div>
+
+      <div class="cta-box bg-slate-900 text-white p-6 md:p-8 rounded-2xl my-8 border-t-4 border-primary-yellow">
+        <h3 class="text-xl font-bold text-white mb-2">Seu automático está dando tranco?</h3>
+        <p class="text-gray-300 text-sm mb-4">
+          Fale com a <strong>BS CAR CENTER</strong> e agende uma avaliação de câmbio automático na R. Pedro Gusso, 2340 - Novo Mundo, Curitiba - PR. Descreva em que situação o tranco aparece.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a href="https://api.whatsapp.com/send?phone=5541998434800&text=Olá! Meu câmbio automático está dando tranco e gostaria de agendar uma avaliação na BS CAR CENTER." target="_blank" rel="noopener noreferrer" class="bg-primary-green hover:bg-green-600 text-white font-bold py-2.5 px-5 rounded-xl text-xs inline-flex items-center gap-2 shadow">
+            Falar com a Equipe no WhatsApp: (41) 99843-4800
+          </a>
+          <a href="/contato" class="bg-white/10 hover:bg-white/20 text-white font-bold py-2.5 px-5 rounded-xl text-xs inline-flex items-center gap-2 border border-white/20">
+            Contato e Localização
+          </a>
+        </div>
+      </div>
+    `
   }
 ];
