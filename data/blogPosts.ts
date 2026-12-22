@@ -1611,5 +1611,205 @@ export const BLOG_POSTS: BlogPost[] = [
         </div>
       </div>
     `
+  },
+  {
+    id: 21,
+    slug: "geometria-e-balanceamento-em-curitiba-quando-fazer",
+    title: "Geometria e Balanceamento em Curitiba: Quando Fazer e Quais Sinais Observar",
+    metaTitle: "Geometria e Balanceamento em Curitiba | BS CAR CENTER",
+    metaDescription: "Volante puxando, pneu gastando de um lado ou vibração no volante? Entenda quando fazer geometria e balanceamento em Curitiba, a diferença entre os dois e onde fazer no Novo Mundo.",
+    excerpt: "Geometria corrige os ângulos das rodas; balanceamento elimina a vibração do conjunto pneu e roda. Veja os sinais de cada um, quando fazer os dois juntos e por que buraco e lombada desregulam o carro em Curitiba.",
+    date: "22 Dez 2026",
+    datePublished: "2026-12-22",
+    dateModified: "2026-12-22",
+    category: "Geometria e Balanceamento",
+    readingTime: "7 min",
+    keywords: ["geometria e balanceamento em Curitiba", "geometria perto de mim Curitiba", "balanceamento perto de mim", "carro puxando para um lado Curitiba", "alinhamento e balanceamento Novo Mundo Curitiba"],
+    image: "/blog/geometria-e-balanceamento-em-curitiba.svg",
+    faq: [
+      { question: "Qual a diferença entre geometria e balanceamento?", answer: "A geometria (alinhamento) ajusta os ângulos das rodas — convergência, câmber e cáster — para o carro andar reto e o pneu gastar por igual. O balanceamento distribui o peso do conjunto pneu e roda para eliminar a vibração que aparece no volante em determinadas velocidades. São serviços diferentes e complementares." },
+      { question: "De quanto em quanto tempo fazer geometria e balanceamento?", answer: "A recomendação geral dos fabricantes é conferir a geometria a cada revisão periódica do veículo e sempre que houver troca de pneus, reparo na suspensão ou na direção, ou pancada forte em buraco ou guia. O balanceamento deve ser refeito a cada troca ou reparo de pneu e quando surgir vibração no volante." },
+      { question: "Carro puxando para um lado é geometria ou pneu?", answer: "Pode ser os dois — e também calibragem diferente entre os lados ou desgaste irregular. A avaliação começa conferindo calibragem e estado dos pneus; persistindo a puxada, a medição da geometria mostra qual ângulo está fora da especificação do fabricante." },
+      { question: "A BS CAR CENTER faz geometria e balanceamento em Curitiba?", answer: "Sim. A BS CAR CENTER, na R. Pedro Gusso, 2340 - Novo Mundo, Curitiba - PR, faz geometria e balanceamento junto com freios, suspensão, scanner, injeção eletrônica, troca de óleo, câmbio automático, motores e escapamentos. Telefone (41) 3268-3473 e WhatsApp (41) 99843-4800." }
+    ],
+    content: `
+      <div class="lead-box bg-blue-50 border-l-4 border-primary-blue p-5 rounded-r-2xl mb-6">
+        <p class="font-semibold text-gray-800 text-base leading-relaxed">
+          <strong>Resposta Direta ao Motorista:</strong> faça <strong>geometria</strong> quando o carro puxar para um lado, o volante ficar torto ou o pneu gastar mais de um lado que do outro; faça <strong>balanceamento</strong> quando o volante <strong>vibrar em determinada velocidade</strong>. Depois de trocar pneus ou mexer na suspensão, confira os dois. Em Curitiba, buracos, valetas e lombadas desregulam a geometria aos poucos — e pneu gasto de forma irregular é dinheiro perdido.
+        </p>
+      </div>
+
+      <h2>Geometria e balanceamento não são a mesma coisa</h2>
+      <p>Os dois serviços andam juntos na conversa, mas corrigem problemas diferentes. A <strong>geometria</strong>, também chamada de alinhamento, ajusta os ângulos das rodas em relação ao solo e entre si: convergência (rodas apontando levemente para dentro ou para fora), câmber (inclinação vertical da roda) e cáster (inclinação do eixo de direção). Quando esses ângulos saem da especificação do fabricante, o carro puxa, o volante entorta e o pneu desgasta de forma irregular.</p>
+      <p>O <strong>balanceamento</strong> trata do conjunto pneu e roda: nenhum conjunto é perfeitamente uniforme, e pequenas diferenças de peso fazem a roda vibrar ao girar rápido. Pesos de balanceamento aplicados no ponto certo eliminam essa vibração, que costuma aparecer no volante entre 80 e 120 km/h e some ao reduzir ou aumentar a velocidade.</p>
+
+      <h2>Sinais de que a geometria está fora</h2>
+      <ul>
+        <li><strong>Carro puxa para um lado:</strong> em rua plana e reta, soltando o volante por um instante com segurança, o carro desvia sempre para o mesmo lado.</li>
+        <li><strong>Volante torto:</strong> andando em linha reta, o volante fica inclinado para um dos lados.</li>
+        <li><strong>Pneu gastando de um lado só:</strong> banda de rodagem mais lisa na borda interna ou externa indica ângulo fora do padrão.</li>
+        <li><strong>Desgaste em escamas:</strong> a borracha parece serrilhada ao passar a mão — sinal clássico de convergência errada.</li>
+        <li><strong>Direção pesada ou instável em curva:</strong> o carro parece "mole" ou demora a responder.</li>
+      </ul>
+      <p>Antes de condenar a geometria, a avaliação confere calibragem (pneu murcho de um lado também puxa), estado dos pneus e folgas na suspensão e na direção: com pivô ou terminal folgado, nenhum alinhamento se mantém. Por isso geometria séria começa com inspeção — veja também nosso guia sobre <a href="/blog/como-saber-se-a-suspensao-precisa-de-avaliacao">como saber se a suspensão precisa de avaliação</a>.</p>
+
+      <h2>Sinais de que falta balanceamento</h2>
+      <ul>
+        <li><strong>Vibração no volante em velocidade de estrada</strong> que aparece e some conforme a velocidade muda.</li>
+        <li><strong>Vibração no banco ou no assoalho:</strong> costuma vir do desbalanceamento das rodas traseiras.</li>
+        <li><strong>Após troca, reparo ou rodízio de pneus:</strong> qualquer intervenção no conjunto pede novo balanceamento.</li>
+        <li><strong>Roda que bateu em buraco ou guia:</strong> além do balanceamento, vale conferir se a roda não empenou.</li>
+      </ul>
+      <p>Rodar desbalanceado não é só desconforto: a vibração acelera o desgaste de rolamentos, terminais e amortecedores e aumenta o desgaste irregular dos pneus. Se a vibração vem acompanhada de barulho ao passar em lombada, o problema pode estar na suspensão — leia <a href="/blog/suspensao-fazendo-barulho-em-lombada-em-curitiba">suspensão fazendo barulho em lombada: o que pode ser</a>.</p>
+
+      <h2>Quando fazer: os momentos certos</h2>
+      <ol>
+        <li><strong>Na troca de pneus:</strong> pneu novo pede geometria conferida e balanceamento feito — é o que garante que ele dure o que deveria durar.</li>
+        <li><strong>Após reparo de suspensão ou direção:</strong> trocou amortecedor, bandeja, pivô ou terminal? A geometria precisa ser refeita.</li>
+        <li><strong>Após pancada forte:</strong> buraco fundo, guia ou valeta em velocidade podem tirar os ângulos do lugar na hora.</li>
+        <li><strong>Nas revisões periódicas:</strong> conferir a geometria na revisão evita descobrir o problema pelo pneu condenado.</li>
+        <li><strong>Antes de viagem longa:</strong> carro alinhado e balanceado cansa menos o motorista e gasta menos combustível e pneu na estrada.</li>
+      </ol>
+
+      <h2>Geometria e balanceamento no Novo Mundo, em Curitiba</h2>
+      <p>Na <strong>BS CAR CENTER</strong>, no Novo Mundo, em Curitiba, a <a href="/servicos/geometria-balanceamento">geometria e balanceamento</a> faz parte de um auto center completo: freios, suspensão, scanner, injeção eletrônica, troca de óleo, câmbio automático, motores e escapamentos. Quem mora no CIC, no Capão Raso ou no Pinheirinho chega em poucos minutos pela Pedro Gusso. Veja a página da <a href="/local/novo-mundo">oficina no Novo Mundo</a> e o artigo anterior sobre <a href="/blog/quando-fazer-geometria-e-balanceamento">quando fazer geometria e balanceamento</a>, que trata da frequência recomendada.</p>
+
+      <h2>Outras pessoas pesquisaram</h2>
+      <ul>
+        <li><a href="/blog/quando-fazer-geometria-e-balanceamento">Quando fazer geometria e balanceamento?</a></li>
+        <li><a href="/blog/escapamento-perto-de-mim-no-novo-mundo-e-no-cic-em-curitiba">Escapamento perto de mim no Novo Mundo e no CIC, em Curitiba</a></li>
+        <li><a href="/blog/suspensao-fazendo-barulho-em-lombada-em-curitiba">Suspensão fazendo barulho em lombada em Curitiba</a></li>
+        <li><a href="/servicos/geometria-balanceamento">Geometria e balanceamento em Curitiba</a></li>
+      </ul>
+
+      <h2>Perguntas Frequentes sobre Geometria e Balanceamento</h2>
+      <div class="faq-section space-y-4 my-6">
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">Qual a diferença entre geometria e balanceamento?</h3>
+          <p class="text-gray-700 text-sm">A geometria ajusta os ângulos das rodas para o carro andar reto e o pneu gastar por igual. O balanceamento distribui o peso do conjunto pneu e roda para eliminar a vibração no volante em determinadas velocidades. São serviços diferentes e complementares.</p>
+        </div>
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">De quanto em quanto tempo fazer geometria e balanceamento?</h3>
+          <p class="text-gray-700 text-sm">Confira a geometria a cada revisão periódica e sempre após troca de pneus, reparo na suspensão ou na direção, ou pancada forte em buraco ou guia. O balanceamento deve ser refeito a cada troca ou reparo de pneu e quando surgir vibração no volante.</p>
+        </div>
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">Carro puxando para um lado é geometria ou pneu?</h3>
+          <p class="text-gray-700 text-sm">Pode ser os dois — e também calibragem diferente entre os lados. A avaliação começa pela calibragem e pelo estado dos pneus; persistindo a puxada, a medição da geometria mostra qual ângulo está fora da especificação.</p>
+        </div>
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">A BS CAR CENTER faz geometria e balanceamento em Curitiba?</h3>
+          <p class="text-gray-700 text-sm">Sim. A BS CAR CENTER, na R. Pedro Gusso, 2340 - Novo Mundo, Curitiba - PR, faz geometria e balanceamento, além de freios, suspensão, scanner, injeção eletrônica, troca de óleo, câmbio automático, motores e escapamentos. Telefone (41) 3268-3473 e WhatsApp (41) 99843-4800.</p>
+        </div>
+      </div>
+
+      <div class="cta-box bg-slate-900 text-white p-6 md:p-8 rounded-2xl my-8 border-t-4 border-primary-yellow">
+        <h3 class="text-xl font-bold text-white mb-2">Seu carro está puxando ou vibrando?</h3>
+        <p class="text-gray-300 text-sm mb-4">
+          Fale com a <strong>BS CAR CENTER</strong> e agende uma avaliação de geometria e balanceamento na R. Pedro Gusso, 2340 - Novo Mundo, Curitiba - PR. Descreva o sinal que o carro apresenta.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a href="https://api.whatsapp.com/send?phone=5541998434800&text=Olá! Meu carro está puxando/vibrando e gostaria de agendar uma avaliação de geometria e balanceamento na BS CAR CENTER." target="_blank" rel="noopener noreferrer" class="bg-primary-green hover:bg-green-600 text-white font-bold py-2.5 px-5 rounded-xl text-xs inline-flex items-center gap-2 shadow">
+            Falar com a Equipe no WhatsApp: (41) 99843-4800
+          </a>
+          <a href="/contato" class="bg-white/10 hover:bg-white/20 text-white font-bold py-2.5 px-5 rounded-xl text-xs inline-flex items-center gap-2 border border-white/20">
+            Contato e Localização
+          </a>
+        </div>
+      </div>
+    `
+  },
+  {
+    id: 22,
+    slug: "escapamento-perto-de-mim-no-novo-mundo-e-no-cic-em-curitiba",
+    title: "Escapamento Perto de Mim no Novo Mundo e no CIC, em Curitiba: Como Escolher",
+    metaTitle: "Escapamento Perto de Mim no Novo Mundo e no CIC | BS CAR CENTER",
+    metaDescription: "Procurando escapamento perto de mim no Novo Mundo ou no CIC, em Curitiba? Veja o que uma oficina completa avalia: catalisador homologado, silencioso, tubulação e escapamento esportivo, na Pedro Gusso.",
+    excerpt: "Quem busca escapamento perto de mim no Novo Mundo ou no CIC precisa de mais que proximidade: diagnóstico do sistema inteiro, catalisador homologado e garantia do serviço. Veja como escolher e o que avaliar.",
+    date: "22 Dez 2026",
+    datePublished: "2026-12-22",
+    dateModified: "2026-12-22",
+    category: "Escapamentos",
+    readingTime: "7 min",
+    keywords: ["escapamento perto de mim Curitiba", "escapamento no Novo Mundo Curitiba", "escapamento no CIC Curitiba", "oficina de escapamentos perto de mim", "troca de escapamento Curitiba"],
+    image: "/blog/escapamento-perto-de-mim-novo-mundo-cic.svg",
+    faq: [
+      { question: "O que uma oficina de escapamentos completa avalia além do silencioso?", answer: "O sistema inteiro: coletor, tubulações, catalisador, silencioso intermediário e final, coxins e suportes. Muitas vezes o barulho vem de um suporte quebrado ou de uma junta vazando, e não da peça maior — por isso a inspeção no elevador vem antes de qualquer troca." },
+      { question: "Catalisador precisa ser homologado?", answer: "Sim. O catalisador faz parte do controle de emissões do veículo e a legislação exige componente adequado ao modelo. Retirar ou esvaziar o catalisador é infração, aumenta consumo e ruído e pode reprovar o carro em inspeção. A troca correta usa catalisador homologado para o veículo." },
+      { question: "Escapamento furado pode esperar?", answer: "Não é o ideal: além do barulho, o vazamento pode deixar gases entrarem na cabine, aumentar o consumo e piorar com a vibração até quebrar suportes vizinhos. Se houver cheiro forte de gases dentro do carro, procure avaliação sem demora." },
+      { question: "A BS CAR CENTER atende escapamento no Novo Mundo e no CIC?", answer: "Sim. A BS CAR CENTER fica na R. Pedro Gusso, 2340 - Novo Mundo, Curitiba - PR, via que liga o Novo Mundo ao CIC e ao Capão Raso. Trabalha com catalisadores homologados, silenciosos, tubulações e escapamentos esportivos, além de manutenção automotiva completa. Telefone (41) 3268-3473 e WhatsApp (41) 99843-4800." }
+    ],
+    content: `
+      <div class="lead-box bg-blue-50 border-l-4 border-primary-blue p-5 rounded-r-2xl mb-6">
+        <p class="font-semibold text-gray-800 text-base leading-relaxed">
+          <strong>Resposta Direta ao Motorista:</strong> quem procura <strong>escapamento perto de mim no Novo Mundo ou no CIC</strong>, em Curitiba, deve escolher uma oficina que inspecione o <strong>sistema inteiro no elevador</strong> — tubulação, catalisador homologado, silenciosos e suportes — antes de trocar qualquer peça. Na <strong>BS CAR CENTER</strong>, na R. Pedro Gusso, 2340, no Novo Mundo, o escapamento é avaliado junto com o restante do carro, em um auto center completo.
+        </p>
+      </div>
+
+      <h2>Perto de mim é só o começo: o que a oficina precisa ter</h2>
+      <p>A busca por "escapamento perto de mim" resolve a distância, mas não resolve o diagnóstico. Barulho embaixo do carro pode vir do silencioso furado, de uma junta vazando, de um suporte quebrado ou até de peça da suspensão — como mostramos no artigo sobre <a href="/blog/barulho-metalico-embaixo-do-carro-escapamento-suspensao-ou-defletor">barulho metálico embaixo do carro</a>. Uma oficina completa levanta o carro, inspeciona o sistema de ponta a ponta e só então indica a peça certa.</p>
+      <ul>
+        <li><strong>Elevador e inspeção visual completa:</strong> sem levantar o carro, vazamento em junta e suporte trincado passam despercebidos.</li>
+        <li><strong>Catalisadores homologados:</strong> peça adequada ao modelo do veículo, dentro da legislação de emissões.</li>
+        <li><strong>Silenciosos, tubulações e escapamentos esportivos:</strong> do reparo do dia a dia à troca completa do sistema.</li>
+        <li><strong>Estrutura de auto center:</strong> se o barulho for suspensão, freio ou motor, o diagnóstico continua na mesma visita.</li>
+      </ul>
+
+      <h2>Sinais de que o escapamento precisa de avaliação</h2>
+      <ul>
+        <li><strong>Barulho mais alto ou ronco diferente:</strong> furo em silencioso ou tubulação é a causa mais comum — veja <a href="/blog/escapamento-fazendo-barulho-o-que-observar">escapamento fazendo barulho: o que observar</a>.</li>
+        <li><strong>Chocalho metálico em baixa rotação:</strong> suporte quebrado, defletor solto ou miolo de catalisador solto.</li>
+        <li><strong>Cheiro de gases dentro do carro:</strong> vazamento antes do silencioso final — não adie a avaliação.</li>
+        <li><strong>Consumo subindo e desempenho caindo:</strong> catalisador entupido ou com defeito aparece assim; leia os <a href="/blog/catalisador-com-defeito-sinais-e-cuidados">sinais de catalisador com defeito</a>.</li>
+        <li><strong>Ferrugem visível e peças soltando:</strong> a corrosão ataca de dentro para fora, por condensação, e de fora para dentro, pela umidade das ruas.</li>
+      </ul>
+      <p>Continuar rodando com o escapamento furado pode sair mais caro: o vazamento força suportes vizinhos, aumenta o consumo e o ruído e pode reprovar o carro. Detalhamos isso em <a href="/blog/escapamento-furado-e-perigoso-continuar-dirigindo">escapamento furado: é perigoso continuar dirigindo?</a> e em <a href="/blog/escapamento-com-problema-aumenta-consumo-de-combustivel">escapamento com problema aumenta o consumo?</a></p>
+
+      <h2>Novo Mundo, CIC e Capão Raso: atendimento pela Pedro Gusso</h2>
+      <p>A <strong>BS CAR CENTER</strong> (antiga BS Escapamentos) fica na <strong>R. Pedro Gusso, 2340 - Novo Mundo, Curitiba - PR</strong>, eixo que liga o Novo Mundo ao CIC e ao Capão Raso. Quem está no CIC, no Pinheirinho ou no Portão chega em poucos minutos. Veja as páginas da <a href="/local/novo-mundo">oficina no Novo Mundo</a> e das <a href="/areas">áreas atendidas</a>, e a página de <a href="/escapamentos-curitiba">escapamentos em Curitiba</a> com todos os serviços do sistema.</p>
+      <p>Além de escapamentos, a BS CAR CENTER faz manutenção automotiva completa: freios, suspensão, geometria e balanceamento, scanner, injeção eletrônica, troca de óleo, câmbio automático e motores. Para quem quer instalar um esportivo, o guia de <a href="/blog/escapamento-esportivo-em-curitiba-o-que-avaliar-antes-de-instalar">escapamento esportivo em Curitiba: o que avaliar antes de instalar</a> explica legalidade, catalisador e ressonância.</p>
+
+      <h2>Outras pessoas pesquisaram</h2>
+      <ul>
+        <li><a href="/blog/geometria-e-balanceamento-em-curitiba-quando-fazer">Geometria e balanceamento em Curitiba: quando fazer</a></li>
+        <li><a href="/blog/como-escolher-uma-oficina-de-escapamentos-em-curitiba">Como escolher uma oficina de escapamentos em Curitiba</a></li>
+        <li><a href="/blog/silencioso-do-carro-fazendo-barulho-causas-como-resolver">Silencioso do carro fazendo barulho: causas e como resolver</a></li>
+        <li><a href="/escapamentos-curitiba">Escapamentos em Curitiba</a></li>
+      </ul>
+
+      <h2>Perguntas Frequentes sobre Escapamento Perto de Mim</h2>
+      <div class="faq-section space-y-4 my-6">
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">O que uma oficina de escapamentos completa avalia além do silencioso?</h3>
+          <p class="text-gray-700 text-sm">O sistema inteiro: coletor, tubulações, catalisador, silencioso intermediário e final, coxins e suportes. Muitas vezes o barulho vem de um suporte quebrado ou de uma junta vazando, e não da peça maior — por isso a inspeção no elevador vem antes de qualquer troca.</p>
+        </div>
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">Catalisador precisa ser homologado?</h3>
+          <p class="text-gray-700 text-sm">Sim. O catalisador faz parte do controle de emissões e a legislação exige componente adequado ao modelo. Retirar ou esvaziar o catalisador é infração, aumenta consumo e ruído e pode reprovar o carro em inspeção.</p>
+        </div>
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">Escapamento furado pode esperar?</h3>
+          <p class="text-gray-700 text-sm">Não é o ideal: além do barulho, o vazamento pode deixar gases entrarem na cabine, aumentar o consumo e piorar até quebrar suportes vizinhos. Com cheiro forte de gases dentro do carro, procure avaliação sem demora.</p>
+        </div>
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">A BS CAR CENTER atende escapamento no Novo Mundo e no CIC?</h3>
+          <p class="text-gray-700 text-sm">Sim. A BS CAR CENTER fica na R. Pedro Gusso, 2340 - Novo Mundo, Curitiba - PR, via que liga o Novo Mundo ao CIC e ao Capão Raso. Trabalha com catalisadores homologados, silenciosos, tubulações e escapamentos esportivos. Telefone (41) 3268-3473 e WhatsApp (41) 99843-4800.</p>
+        </div>
+      </div>
+
+      <div class="cta-box bg-slate-900 text-white p-6 md:p-8 rounded-2xl my-8 border-t-4 border-primary-yellow">
+        <h3 class="text-xl font-bold text-white mb-2">Escapamento fazendo barulho perto de você?</h3>
+        <p class="text-gray-300 text-sm mb-4">
+          Fale com a <strong>BS CAR CENTER</strong> e agende uma avaliação do escapamento na R. Pedro Gusso, 2340 - Novo Mundo, Curitiba - PR. Descreva o barulho e quando ele aparece.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a href="https://api.whatsapp.com/send?phone=5541998434800&text=Olá! Meu escapamento está fazendo barulho e gostaria de agendar uma avaliação na BS CAR CENTER." target="_blank" rel="noopener noreferrer" class="bg-primary-green hover:bg-green-600 text-white font-bold py-2.5 px-5 rounded-xl text-xs inline-flex items-center gap-2 shadow">
+            Falar com a Equipe no WhatsApp: (41) 99843-4800
+          </a>
+          <a href="/contato" class="bg-white/10 hover:bg-white/20 text-white font-bold py-2.5 px-5 rounded-xl text-xs inline-flex items-center gap-2 border border-white/20">
+            Contato e Localização
+          </a>
+        </div>
+      </div>
+    `
   }
 ];
