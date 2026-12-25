@@ -1811,5 +1811,212 @@ export const BLOG_POSTS: BlogPost[] = [
         </div>
       </div>
     `
+  },
+  {
+    id: 23,
+    slug: "revisao-para-viagem-em-curitiba-o-que-conferir-antes-de-pegar-a-estrada",
+    title: "Revisão para Viagem em Curitiba: O Que Conferir Antes de Pegar a Estrada",
+    metaTitle: "Revisão para Viagem em Curitiba | BS CAR CENTER",
+    metaDescription: "Vai viajar de carro saindo de Curitiba? Veja o que conferir na revisão antes da viagem: freios, suspensão, geometria, óleo, escapamento e scanner, no Novo Mundo.",
+    excerpt: "Freio gasto, pneu desregulado e óleo vencido são os problemas que mais estragam viagem. Veja o checklist de revisão antes de pegar a estrada, quanto tempo antes fazer e o que não pode ficar para a véspera.",
+    date: "25 Dez 2026",
+    datePublished: "2026-12-25",
+    dateModified: "2026-12-25",
+    category: "Manutenção Preventiva",
+    readingTime: "8 min",
+    keywords: ["revisão para viagem Curitiba", "revisão de férias Curitiba", "checklist revisão antes de viajar", "revisão do carro antes da viagem Novo Mundo", "manutenção preventiva Curitiba"],
+    image: "/blog/revisao-para-viagem-em-curitiba.svg",
+    faq: [
+      { question: "Quanto tempo antes da viagem devo fazer a revisão?", answer: "O ideal é fazer a revisão de 7 a 15 dias antes de viajar. Assim, se aparecer algum item para trocar — pastilha de freio, amortecedor, pneu ou bateria de testes no scanner — há tempo de resolver sem correria e de rodar alguns dias na cidade confirmando que está tudo certo antes de pegar a estrada." },
+      { question: "O que é conferido numa revisão para viagem?", answer: "Freios (pastilhas, discos e fluido), suspensão e direção (folgas, amortecedores, buchas), geometria e balanceamento, estado e calibragem dos pneus e do estepe, óleo do motor e filtros, óleo do câmbio automático quando aplicável, escapamento (furos, suportes e catalisador), scanner para falhas eletrônicas guardadas e luzes do painel." },
+      { question: "Preciso trocar o óleo antes de viajar?", answer: "Se a viagem vai fazer o óleo vencer por quilometragem no meio do caminho, ou se ele já está perto do prazo por tempo, vale trocar antes. Óleo vencido perde a proteção justamente no uso mais exigente do motor: horas seguidas de estrada, com o carro carregado." },
+      { question: "A BS CAR CENTER faz revisão para viagem em Curitiba?", answer: "Sim. A BS CAR CENTER, na R. Pedro Gusso, 2340 - Novo Mundo, Curitiba - PR, faz a conferência completa: freios, suspensão, geometria e balanceamento, scanner, injeção eletrônica, troca de óleo, câmbio automático, motores e escapamentos. Telefone (41) 3268-3473 e WhatsApp (41) 99843-4800." }
+    ],
+    content: `
+      <div class="lead-box bg-blue-50 border-l-4 border-primary-blue p-5 rounded-r-2xl mb-6">
+        <p class="font-semibold text-gray-800 text-base leading-relaxed">
+          <strong>Resposta Direta ao Motorista:</strong> faça a <strong>revisão para viagem de 7 a 15 dias antes de sair</strong>, conferindo <strong>freios, suspensão, geometria e balanceamento, pneus e estepe, óleo e filtros, escapamento e scanner</strong>. Problema que na cidade é um incômodo, na estrada vira guincho, diária perdida e risco para a família. Quem sai de Curitiba para o litoral, para o interior ou para Santa Catarina roda horas seguidas com o carro carregado — é o uso mais exigente do ano para o carro.
+        </p>
+      </div>
+
+      <h2>Por que a revisão de viagem é diferente da revisão comum</h2>
+      <p>Na cidade, o carro roda pouco por vez e qualquer barulho novo pode ser avaliado na semana seguinte. Na estrada, o cenário muda: velocidade constante e alta por horas, peso de bagagem e passageiros, descidas longas de serra que exigem o freio sem descanso e nenhum acostamento seguro para "ver o que foi". Por isso a revisão para viagem prioriza os itens de <strong>segurança e de falha que imobiliza o carro</strong>, e não a manutenção estética ou de conforto.</p>
+      <p>Outro ponto: fazer a revisão na véspera é o erro mais comum. Se a avaliação apontar um amortecedor vazando ou um disco de freio no limite, a troca precisa de peça, de tempo de serviço e de alguns dias de uso na cidade para confirmar que ficou tudo certo. Revisão boa é a que termina com folga no calendário.</p>
+
+      <h2>Checklist da revisão para viagem</h2>
+      <h3>1. Freios: o item número um</h3>
+      <p>Pastilhas no fim da vida, discos riscados ou finos e fluido de freio vencido aparecem justamente na descida de serra, quando o freio é exigido por minutos seguidos e pode perder eficiência por superaquecimento. A conferência mede a espessura das pastilhas e dos discos, procura vazamentos e testa o pedal. Se o seu carro já apresenta algum sinal da lista do guia de <a href="/blog/sinais-de-desgaste-nos-freios">sinais de desgaste nos freios</a> ou do artigo sobre <a href="/blog/freio-fazendo-barulho-em-curitiba-o-que-pode-ser">freio fazendo barulho</a>, não viaje sem avaliar.</p>
+      <h3>2. Suspensão e direção</h3>
+      <p>Amortecedor cansado aumenta a distância de frenagem e deixa o carro instável em curva e com vento lateral — situação típica de estrada. Buchas, pivôs e terminais com folga fazem o carro "dançar" e gastam o pneu de forma irregular. A avaliação levanta o carro e confere peça por peça; barulho em lombada é um dos avisos, como mostra o guia de <a href="/blog/suspensao-fazendo-barulho-em-lombada-em-curitiba">suspensão fazendo barulho em lombada</a>.</p>
+      <h3>3. Geometria, balanceamento, pneus e estepe</h3>
+      <p>Carro desalinhado cansa o motorista (é preciso corrigir o volante o tempo todo), gasta o pneu pelo caminho e piora o consumo. Vibração no volante em velocidade de estrada é falta de balanceamento. Some a isso a conferência do estado e da calibragem dos pneus — incluindo o <strong>estepe</strong>, que costuma ser lembrado só quando fura, murcho ou vencido. O detalhamento está no guia de <a href="/blog/geometria-e-balanceamento-em-curitiba-quando-fazer">geometria e balanceamento: quando fazer</a>.</p>
+      <h3>4. Óleo do motor, filtros e óleo do câmbio</h3>
+      <p>Confira o prazo do óleo por quilometragem <strong>somando a viagem inteira</strong>: se ele vence no meio do trajeto, troque antes de sair. O mesmo vale para o óleo do câmbio automático em carros que já apresentam tranco ou estão no intervalo de avaliação — veja <a href="/blog/troca-de-oleo-de-cambio-automatico-quando-avaliar">quando avaliar o óleo do câmbio automático</a> e <a href="/blog/cambio-automatico-dando-tranco-em-curitiba-o-que-pode-ser">câmbio automático dando tranco</a>.</p>
+      <h3>5. Escapamento</h3>
+      <p>Escapamento furado, solto ou com suporte quebrado piora com a vibração de horas de estrada: o que era um furinho vira peça arrastando. A conferência verifica furos, suportes, silencioso e sinais de catalisador com problema, que também derruba o desempenho — tema do guia <a href="/blog/escapamento-fazendo-barulho-o-que-observar">escapamento fazendo barulho: o que observar</a>.</p>
+      <h3>6. Scanner e luzes do painel</h3>
+      <p>Falhas eletrônicas ficam guardadas na memória do carro mesmo quando a luz apaga. Passar o scanner antes da viagem revela código de injeção, de câmbio e de sensores que podem virar pane longe de casa. Entenda o alcance do diagnóstico no artigo <a href="/blog/o-que-o-scanner-automotivo-consegue-identificar">o que o scanner automotivo consegue identificar</a> e, se a luz estiver acesa, no guia da <a href="/blog/luz-da-injecao-acesa-em-curitiba-o-que-pode-ser">luz da injeção acesa</a>.</p>
+
+      <h2>O que o motorista confere em casa</h2>
+      <ul>
+        <li><strong>Calibragem de todos os pneus, estepe incluído</strong>, com o carro carregado seguindo a tabela do fabricante.</li>
+        <li><strong>Nível do óleo e do líquido de arrefecimento</strong> (com o motor frio), sem completar "no escuro" se o nível baixa sempre.</li>
+        <li><strong>Limpadores e água do esguicho:</strong> chuva de verão na estrada sem visibilidade é risco real.</li>
+        <li><strong>Todas as luzes:</strong> faróis, lanternas, freio, setas e luz de ré.</li>
+        <li><strong>Macaco, chave de roda e triângulo</strong> presentes e acessíveis (não embaixo de toda a bagagem).</li>
+      </ul>
+
+      <h2>Revisão para viagem no Novo Mundo, em Curitiba</h2>
+      <p>Na <strong>BS CAR CENTER</strong>, no Novo Mundo, em Curitiba, a revisão para viagem cobre o auto center inteiro em uma visita só: <a href="/servicos/freios">freios</a>, <a href="/servicos/suspensao">suspensão</a>, <a href="/servicos/geometria-balanceamento">geometria e balanceamento</a>, <a href="/servicos/scanner-automotivo">scanner</a>, <a href="/servicos/injecao-eletronica">injeção eletrônica</a>, <a href="/servicos/troca-de-oleo">troca de óleo</a>, <a href="/servicos/cambio-automatico">câmbio automático</a>, <a href="/servicos/motores">motores</a> e <a href="/servicos/escapamentos">escapamentos</a>. Quem mora no CIC, no Capão Raso e no Pinheirinho chega em poucos minutos pela Pedro Gusso — veja a página da <a href="/local/novo-mundo">oficina no Novo Mundo</a>. Atendimento de segunda a sexta, das 08:00 às 18:00, e sábado, das 08:00 às 12:00: agende com antecedência, porque na semana entre Natal e Ano Novo e em janeiro a procura por revisão de férias é a maior do ano.</p>
+
+      <h2>Outras pessoas pesquisaram</h2>
+      <ul>
+        <li><a href="/blog/carro-perdendo-potencia-em-curitiba-o-que-pode-ser">Carro perdendo potência em Curitiba: o que pode ser</a></li>
+        <li><a href="/blog/troca-de-oleo-em-curitiba-quando-trocar-o-oleo-do-motor">Troca de óleo em Curitiba: quando trocar o óleo do motor</a></li>
+        <li><a href="/blog/geometria-e-balanceamento-em-curitiba-quando-fazer">Geometria e balanceamento em Curitiba: quando fazer</a></li>
+        <li><a href="/blog/sinais-de-desgaste-nos-freios">Sinais de desgaste nos freios</a></li>
+      </ul>
+
+      <h2>Perguntas Frequentes sobre Revisão para Viagem</h2>
+      <div class="faq-section space-y-4 my-6">
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">Quanto tempo antes da viagem devo fazer a revisão?</h3>
+          <p class="text-gray-700 text-sm">De 7 a 15 dias antes. Assim há tempo de trocar o que for necessário e rodar alguns dias na cidade confirmando o serviço antes de pegar a estrada.</p>
+        </div>
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">O que é conferido numa revisão para viagem?</h3>
+          <p class="text-gray-700 text-sm">Freios, suspensão e direção, geometria e balanceamento, pneus e estepe, óleo do motor e filtros, óleo do câmbio automático quando aplicável, escapamento e scanner para falhas eletrônicas guardadas.</p>
+        </div>
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">Preciso trocar o óleo antes de viajar?</h3>
+          <p class="text-gray-700 text-sm">Se a quilometragem da viagem fizer o óleo vencer no caminho, ou se ele já estiver perto do prazo por tempo, troque antes. Na estrada o motor trabalha horas seguidas com o carro carregado.</p>
+        </div>
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">A BS CAR CENTER faz revisão para viagem em Curitiba?</h3>
+          <p class="text-gray-700 text-sm">Sim. A BS CAR CENTER, na R. Pedro Gusso, 2340 - Novo Mundo, Curitiba - PR, confere freios, suspensão, geometria e balanceamento, scanner, injeção eletrônica, troca de óleo, câmbio automático, motores e escapamentos. Telefone (41) 3268-3473 e WhatsApp (41) 99843-4800.</p>
+        </div>
+      </div>
+
+      <div class="cta-box bg-slate-900 text-white p-6 md:p-8 rounded-2xl my-8 border-t-4 border-primary-yellow">
+        <h3 class="text-xl font-bold text-white mb-2">Vai pegar a estrada?</h3>
+        <p class="text-gray-300 text-sm mb-4">
+          Agende a revisão para viagem na <strong>BS CAR CENTER</strong>, na R. Pedro Gusso, 2340 - Novo Mundo, Curitiba - PR, com antecedência — não deixe para a véspera. Conte a data da viagem e o destino.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a href="https://api.whatsapp.com/send?phone=5541998434800&text=Olá! Vou viajar de carro e gostaria de agendar uma revisão para viagem na BS CAR CENTER." target="_blank" rel="noopener noreferrer" class="bg-primary-green hover:bg-green-600 text-white font-bold py-2.5 px-5 rounded-xl text-xs inline-flex items-center gap-2 shadow">
+            Falar com a Equipe no WhatsApp: (41) 99843-4800
+          </a>
+          <a href="/contato" class="bg-white/10 hover:bg-white/20 text-white font-bold py-2.5 px-5 rounded-xl text-xs inline-flex items-center gap-2 border border-white/20">
+            Contato e Localização
+          </a>
+        </div>
+      </div>
+    `
+  },
+  {
+    id: 24,
+    slug: "carro-perdendo-potencia-em-curitiba-o-que-pode-ser",
+    title: "Carro Perdendo Potência em Curitiba: O Que Pode Ser e Como Diagnosticar",
+    metaTitle: "Carro Perdendo Potência em Curitiba | BS CAR CENTER",
+    metaDescription: "Carro fraco, sem força na subida ou acelerando sem responder em Curitiba? Veja as causas ligadas a catalisador, injeção eletrônica, escapamento e câmbio — e como o scanner diagnostica.",
+    excerpt: "Perda de potência tem causa mecânica ou eletrônica: catalisador entupido, falha de injeção, escapamento obstruído ou câmbio patinando. Veja os sinais que diferenciam cada uma e por que trocar peça sem diagnóstico sai caro.",
+    date: "25 Dez 2026",
+    datePublished: "2026-12-25",
+    dateModified: "2026-12-25",
+    category: "Injeção Eletrônica",
+    readingTime: "8 min",
+    keywords: ["carro perdendo potência Curitiba", "carro fraco sem força Curitiba", "carro sem força na subida", "catalisador entupido sintomas", "perda de potência injeção eletrônica"],
+    image: "/blog/carro-perdendo-potencia-em-curitiba.svg",
+    faq: [
+      { question: "Carro perdendo potência pode ser o catalisador?", answer: "Sim. Catalisador entupido ou derretido por dentro impede a saída dos gases do escapamento e o motor 'respira' mal: o carro fica fraco principalmente em subida e em aceleração, pode esquentar mais que o normal e acender a luz da injeção. O diagnóstico confirma com scanner e avaliação do sistema de escapamento antes de condenar a peça." },
+      { question: "Perda de potência com luz da injeção acesa é grave?", answer: "É sinal de que a central eletrônica registrou uma falha — pode ser sensor, bico injetor, bobina, vela ou o próprio catalisador. Se a luz estiver piscando, o risco é maior (falha de combustão pode danificar o catalisador) e o ideal é reduzir o uso do carro e procurar avaliação o quanto antes." },
+      { question: "Carro fraco pode ser o câmbio automático?", answer: "Pode. Quando o câmbio patina, o motor acelera (o giro sobe) mas o carro não ganha velocidade na mesma proporção. Tranco nas trocas e demora para engatar acompanham o quadro. É diferente da perda de potência do motor, em que o giro também custa a subir." },
+      { question: "Como é feito o diagnóstico de perda de potência?", answer: "Começa pela leitura com scanner (códigos de falha e parâmetros ao vivo), segue pela avaliação da injeção eletrônica e do escapamento — incluindo o catalisador — e por testes de rodagem. Só depois do diagnóstico é que se define a peça ou o reparo, para não trocar componente bom por tentativa." }
+    ],
+    content: `
+      <div class="lead-box bg-blue-50 border-l-4 border-primary-blue p-5 rounded-r-2xl mb-6">
+        <p class="font-semibold text-gray-800 text-base leading-relaxed">
+          <strong>Resposta Direta ao Motorista:</strong> carro perdendo potência costuma ter uma destas causas: <strong>catalisador entupido, falha na injeção eletrônica, escapamento obstruído ou câmbio automático patinando</strong>. O sintoma muda conforme a causa — fraco na subida, giro subindo sem o carro andar, engasgo ao acelerar — e é esse detalhe que orienta o diagnóstico com <strong>scanner</strong>. Trocar peça por tentativa, sem diagnosticar, é o caminho mais caro.
+        </p>
+      </div>
+
+      <h2>Primeiro passo: descrever o sintoma certo</h2>
+      <p>"Carro fraco" é um sintoma, não um diagnóstico. Antes de qualquer peça, vale observar <strong>quando</strong> a perda aparece, porque cada padrão aponta para um sistema:</p>
+      <ul>
+        <li><strong>Fraco na subida e ao acelerar fundo, com giro custando a subir:</strong> motor sem vazão ou sem mistura certa — catalisador, escapamento ou injeção.</li>
+        <li><strong>Giro sobe, mas o carro não ganha velocidade:</strong> câmbio patinando (automático) ou embreagem no fim (manual).</li>
+        <li><strong>Engasga, falha e depois "acorda":</strong> falha intermitente de injeção ou ignição, típica de bico, bobina ou vela.</li>
+        <li><strong>Fraco sempre, com consumo piorando junto:</strong> manutenção atrasada acumulada — óleo vencido, filtros saturados e falhas guardadas.</li>
+        <li><strong>Fraco com luz da injeção acesa ou piscando:</strong> a central já sabe que algo está errado; o scanner lê o quê.</li>
+      </ul>
+
+      <h2>Catalisador entupido: o motor que não consegue "respirar"</h2>
+      <p>O catalisador fica no escapamento e trata os gases do motor. Quando a cerâmica interna quebra ou derrete — muitas vezes consequência de falha de combustão não resolvida —, a passagem dos gases estreita e o motor perde força como quem tenta correr respirando por um canudo. Os sinais clássicos: perda progressiva de potência, piora em subida, calor excessivo sob o carro e, em casos avançados, o motor mal passa de certa rotação. O tema é detalhado no guia <a href="/blog/catalisador-com-defeito-sinais-e-cuidados">catalisador com defeito: sinais e cuidados</a> — e vale o alerta: trocar o catalisador sem corrigir a falha que o danificou condena a peça nova também.</p>
+
+      <h2>Injeção eletrônica: mistura errada, força errada</h2>
+      <p>A <a href="/servicos/injecao-eletronica">injeção eletrônica</a> decide quanto combustível e ar entram no motor a cada instante, com base em sensores. Sensor de oxigênio (sonda lambda) cansado, bico injetor sujo ou falhando, sensor de fluxo de ar impreciso ou falha de ignição deixam a mistura pobre ou rica demais — e os dois extremos tiram potência, um por falta de combustível, outro por afogamento e sujeira interna. Quase sempre a <a href="/blog/luz-da-injecao-acesa-em-curitiba-o-que-pode-ser">luz da injeção acesa</a> acompanha o quadro, fixa ou piscando; o <a href="/servicos/scanner-automotivo">scanner automotivo</a> lê os códigos e os parâmetros ao vivo que separam uma causa da outra.</p>
+
+      <h2>Escapamento obstruído ou vazando antes da hora</h2>
+      <p>Além do catalisador, o próprio <a href="/servicos/escapamentos">sistema de escapamento</a> influencia o rendimento: silencioso com miolo solto pode obstruir a passagem, e vazamento antes da sonda lambda falseia a leitura do sensor e bagunça a mistura. Barulho diferente acompanhando a perda de força é pista importante — compare com os sinais de <a href="/blog/escapamento-com-problema-aumenta-consumo-de-combustivel">escapamento com problema aumentando o consumo</a> e de <a href="/blog/silencioso-do-carro-fazendo-barulho-causas-como-resolver">silencioso fazendo barulho</a>.</p>
+
+      <h2>E quando o problema é o câmbio?</h2>
+      <p>No carro automático, patinação imita perda de potência: o motorista acelera, o motor grita, mas a velocidade não acompanha. Somam-se trancos e demora nas trocas. As causas passam por óleo do câmbio vencido ou em nível errado e desgaste interno — o ponto de partida está nos guias <a href="/blog/cambio-automatico-dando-tranco-em-curitiba-o-que-pode-ser">câmbio automático dando tranco</a> e <a href="/blog/troca-de-oleo-de-cambio-automatico-quando-avaliar">troca de óleo de câmbio automático: quando avaliar</a>. Diferenciar motor de câmbio no primeiro teste de rodagem economiza metade do diagnóstico.</p>
+
+      <h2>Como o diagnóstico é feito, na prática</h2>
+      <ol>
+        <li><strong>Conversa e teste de rodagem:</strong> quando perde força, com qual combustível, desde quando, com luz acesa ou não.</li>
+        <li><strong>Scanner:</strong> códigos de falha atuais e históricos, parâmetros ao vivo de injeção e sensores.</li>
+        <li><strong>Avaliação do escapamento e do catalisador:</strong> vazão, vazamentos, estado físico e sinais de superaquecimento.</li>
+        <li><strong>Conferência de manutenção básica:</strong> óleo, filtros e itens vencidos que derrubam o rendimento.</li>
+        <li><strong>Orçamento só depois do diagnóstico:</strong> peça definida pela causa encontrada, não por tentativa.</li>
+      </ol>
+      <p>Esse método importa porque os sintomas se cruzam: catalisador entupido acende luz de injeção, falha de injeção danifica catalisador, e os dois deixam o carro fraco. Quem troca na ordem errada paga duas vezes.</p>
+
+      <h2>Diagnóstico de perda de potência no Novo Mundo, em Curitiba</h2>
+      <p>Na <strong>BS CAR CENTER</strong>, no Novo Mundo, em Curitiba, o diagnóstico reúne no mesmo lugar <a href="/servicos/scanner-automotivo">scanner</a>, <a href="/servicos/injecao-eletronica">injeção eletrônica</a>, <a href="/servicos/escapamentos">escapamentos e catalisadores homologados</a>, <a href="/servicos/cambio-automatico">câmbio automático</a> e <a href="/servicos/motores">motores</a> — o carro não precisa peregrinar de oficina em oficina entre uma hipótese e outra. Veja a página da <a href="/local/novo-mundo">oficina no Novo Mundo</a>; quem está no CIC, no Capão Raso ou no Pinheirinho chega em poucos minutos pela Pedro Gusso. E se a perda de potência apareceu justo na véspera de viajar, trate como prioridade: confira também o checklist da <a href="/blog/revisao-para-viagem-em-curitiba-o-que-conferir-antes-de-pegar-a-estrada">revisão para viagem</a>.</p>
+
+      <h2>Outras pessoas pesquisaram</h2>
+      <ul>
+        <li><a href="/blog/revisao-para-viagem-em-curitiba-o-que-conferir-antes-de-pegar-a-estrada">Revisão para viagem em Curitiba: o que conferir antes de pegar a estrada</a></li>
+        <li><a href="/blog/catalisador-com-defeito-sinais-e-cuidados">Catalisador com defeito: sinais e cuidados</a></li>
+        <li><a href="/blog/luz-da-injecao-acesa-em-curitiba-o-que-pode-ser">Luz da injeção acesa em Curitiba: o que pode ser</a></li>
+        <li><a href="/blog/o-que-o-scanner-automotivo-consegue-identificar">O que o scanner automotivo consegue identificar</a></li>
+      </ul>
+
+      <h2>Perguntas Frequentes sobre Perda de Potência</h2>
+      <div class="faq-section space-y-4 my-6">
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">Carro perdendo potência pode ser o catalisador?</h3>
+          <p class="text-gray-700 text-sm">Sim. Catalisador entupido impede a saída dos gases e o motor perde força, principalmente em subida e aceleração. O diagnóstico com scanner e a avaliação do escapamento confirmam antes da troca — e a falha que danificou o catalisador precisa ser corrigida junto.</p>
+        </div>
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">Perda de potência com luz da injeção acesa é grave?</h3>
+          <p class="text-gray-700 text-sm">A central registrou uma falha: pode ser sensor, bico, bobina, vela ou catalisador. Luz piscando indica falha de combustão ativa e pede avaliação o quanto antes, com uso reduzido do carro.</p>
+        </div>
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">Carro fraco pode ser o câmbio automático?</h3>
+          <p class="text-gray-700 text-sm">Pode. Se o giro sobe e o carro não ganha velocidade na mesma proporção, o câmbio pode estar patinando. Tranco e demora nas trocas reforçam a suspeita; é diferente da perda de força do motor, em que o giro também custa a subir.</p>
+        </div>
+        <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+          <h3 class="font-bold text-gray-900 text-base mb-1">Como é feito o diagnóstico de perda de potência?</h3>
+          <p class="text-gray-700 text-sm">Scanner com códigos e parâmetros ao vivo, avaliação de injeção e de escapamento/catalisador, conferência da manutenção básica e teste de rodagem. A peça só é definida depois do diagnóstico, para não trocar componente bom por tentativa.</p>
+        </div>
+      </div>
+
+      <div class="cta-box bg-slate-900 text-white p-6 md:p-8 rounded-2xl my-8 border-t-4 border-primary-yellow">
+        <h3 class="text-xl font-bold text-white mb-2">Seu carro está fraco ou sem força?</h3>
+        <p class="text-gray-300 text-sm mb-4">
+          Fale com a <strong>BS CAR CENTER</strong> e agende um diagnóstico com scanner na R. Pedro Gusso, 2340 - Novo Mundo, Curitiba - PR. Descreva quando a perda de potência aparece: na subida, ao acelerar ou com a luz acesa.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a href="https://api.whatsapp.com/send?phone=5541998434800&text=Olá! Meu carro está perdendo potência e gostaria de agendar um diagnóstico na BS CAR CENTER." target="_blank" rel="noopener noreferrer" class="bg-primary-green hover:bg-green-600 text-white font-bold py-2.5 px-5 rounded-xl text-xs inline-flex items-center gap-2 shadow">
+            Falar com a Equipe no WhatsApp: (41) 99843-4800
+          </a>
+          <a href="/contato" class="bg-white/10 hover:bg-white/20 text-white font-bold py-2.5 px-5 rounded-xl text-xs inline-flex items-center gap-2 border border-white/20">
+            Contato e Localização
+          </a>
+        </div>
+      </div>
+    `
   }
 ];
